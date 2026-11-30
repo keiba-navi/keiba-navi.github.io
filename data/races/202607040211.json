@@ -1,0 +1,5143 @@
+{
+ "thin_data": false,
+ "condition": {
+  "race_id": "202607040211",
+  "source": "netkeiba:shutuba",
+  "complete": 0,
+  "grade": "G1",
+  "race_name": "チャンピオンズＣ",
+  "surface": "ダート",
+  "distance": 1800,
+  "turn": "左",
+  "weather": null,
+  "going": null,
+  "date": "2026-12-06",
+  "course": "中京",
+  "race_no": 11,
+  "head_count": 19,
+  "draw_pending": true
+ },
+ "course_profile": {
+  "course": "中京",
+  "surface": "ダート",
+  "distance": 1800,
+  "tolerance": 200,
+  "races": 244,
+  "runners": 3296,
+  "by_frame": [
+   {
+    "key": "1",
+    "n": 323,
+    "win": 16,
+    "top2": 43,
+    "top3": 67,
+    "win_rate": 0.04953560371517028,
+    "top3_rate": 0.20743034055727555,
+    "avg_finish": 7.609907120743034,
+    "win_score": 0.05074690292807522,
+    "top3_score": 0.20763197005367584,
+    "roi_win": 0.46408668730650154
+   },
+   {
+    "key": "2",
+    "n": 351,
+    "win": 21,
+    "top2": 50,
+    "top3": 82,
+    "win_rate": 0.05982905982905983,
+    "top3_rate": 0.2336182336182336,
+    "avg_finish": 7.330484330484331,
+    "win_score": 0.060394036938894335,
+    "top3_score": 0.23239289953749545,
+    "roi_win": 0.3923076923076923
+   },
+   {
+    "key": "3",
+    "n": 372,
+    "win": 29,
+    "top2": 61,
+    "top3": 95,
+    "win_rate": 0.07795698924731183,
+    "top3_rate": 0.2553763440860215,
+    "avg_finish": 7.317204301075269,
+    "win_score": 0.07756680536818826,
+    "top3_score": 0.25310654522553777,
+    "roi_win": 0.49811827956989246
+   },
+   {
+    "key": "4",
+    "n": 404,
+    "win": 33,
+    "top2": 58,
+    "top3": 86,
+    "win_rate": 0.08168316831683169,
+    "top3_rate": 0.21287128712871287,
+    "avg_finish": 7.391089108910891,
+    "win_score": 0.08114666911398537,
+    "top3_score": 0.21277774935945945,
+    "roi_win": 0.6217821782178218
+   },
+   {
+    "key": "5",
+    "n": 425,
+    "win": 38,
+    "top2": 67,
+    "top3": 83,
+    "win_rate": 0.08941176470588236,
+    "top3_rate": 0.1952941176470588,
+    "avg_finish": 7.557647058823529,
+    "win_score": 0.08855323079624673,
+    "top3_score": 0.1959949791649681,
+    "roi_win": 0.9997647058823529
+   },
+   {
+    "key": "6",
+    "n": 448,
+    "win": 37,
+    "top2": 71,
+    "top3": 118,
+    "win_rate": 0.08258928571428571,
+    "top3_rate": 0.26339285714285715,
+    "avg_finish": 7.055803571428571,
+    "win_score": 0.08206450364173033,
+    "top3_score": 0.26114907206925386,
+    "roi_win": 0.9654017857142857
+   },
+   {
+    "key": "7",
+    "n": 469,
+    "win": 34,
+    "top2": 56,
+    "top3": 90,
+    "win_rate": 0.07249466950959488,
+    "top3_rate": 0.19189765458422176,
+    "avg_finish": 7.590618336886994,
+    "win_score": 0.07240529182889528,
+    "top3_score": 0.1926743675427624,
+    "roi_win": 0.7053304904051173
+   },
+   {
+    "key": "8",
+    "n": 475,
+    "win": 36,
+    "top2": 82,
+    "top3": 111,
+    "win_rate": 0.07578947368421053,
+    "top3_rate": 0.2336842105263158,
+    "avg_finish": 7.450526315789474,
+    "win_score": 0.07556805596834303,
+    "top3_score": 0.23276316308769862,
+    "roi_win": 0.6343157894736842
+   }
+  ],
+  "by_style": [
+   {
+    "key": "先行",
+    "n": 609,
+    "win": 88,
+    "top2": 159,
+    "top3": 222,
+    "win_rate": 0.1444991789819376,
+    "top3_rate": 0.3645320197044335,
+    "avg_finish": 6.543513957307061,
+    "win_score": 0.14214020302755134,
+    "top3_score": 0.3596466863726722,
+    "roi_win": 1.0175697865353037
+   },
+   {
+    "key": "逃げ",
+    "n": 243,
+    "win": 35,
+    "top2": 57,
+    "top3": 84,
+    "win_rate": 0.1440329218106996,
+    "top3_rate": 0.345679012345679,
+    "avg_finish": 6.650205761316872,
+    "win_score": 0.13842656921798402,
+    "top3_score": 0.335428767028178,
+    "roi_win": 1.4950617283950618
+   },
+   {
+    "key": "差し",
+    "n": 1264,
+    "win": 76,
+    "top2": 183,
+    "top3": 277,
+    "win_rate": 0.060126582278481014,
+    "top3_rate": 0.21914556962025317,
+    "avg_finish": 7.265822784810126,
+    "win_score": 0.0602851929161447,
+    "top3_score": 0.21901695150187758,
+    "roi_win": 0.5960443037974683
+   },
+   {
+    "key": "追込",
+    "n": 1151,
+    "win": 45,
+    "top2": 89,
+    "top3": 149,
+    "win_rate": 0.03909643788010426,
+    "top3_rate": 0.12945264986967853,
+    "avg_finish": 8.189400521285839,
+    "win_score": 0.039629536895243206,
+    "top3_score": 0.13084352325227228,
+    "roi_win": 0.41459600347523895
+   }
+  ],
+  "by_popularity": [
+   {
+    "key": "1",
+    "n": 244,
+    "win": 91,
+    "top2": 131,
+    "top3": 166,
+    "win_rate": 0.3729508196721312,
+    "top3_rate": 0.680327868852459,
+    "avg_finish": 3.3524590163934427,
+    "win_score": 0.3500234382739765,
+    "top3_score": 0.6447642641227683,
+    "roi_win": 0.910655737704918
+   },
+   {
+    "key": "2",
+    "n": 242,
+    "win": 41,
+    "top2": 85,
+    "top3": 123,
+    "win_rate": 0.16942148760330578,
+    "top3_rate": 0.5082644628099173,
+    "avg_finish": 4.417355371900826,
+    "win_score": 0.16185567826080074,
+    "top3_score": 0.48556399132981226,
+    "roi_win": 0.7066115702479339
+   },
+   {
+    "key": "3",
+    "n": 243,
+    "win": 27,
+    "top2": 70,
+    "top3": 105,
+    "win_rate": 0.1111111111111111,
+    "top3_rate": 0.43209876543209874,
+    "avg_finish": 5.082304526748971,
+    "win_score": 0.10800831826741368,
+    "top3_score": 0.41527667577342514,
+    "roi_win": 0.68559670781893
+   },
+   {
+    "key": "4",
+    "n": 244,
+    "win": 21,
+    "top2": 48,
+    "top3": 75,
+    "win_rate": 0.0860655737704918,
+    "top3_rate": 0.3073770491803279,
+    "avg_finish": 5.823770491803279,
+    "win_score": 0.08487192312246136,
+    "top3_score": 0.30006729442579855,
+    "roi_win": 0.7209016393442623
+   },
+   {
+    "key": "5",
+    "n": 242,
+    "win": 24,
+    "top2": 44,
+    "top3": 69,
+    "win_rate": 0.09917355371900827,
+    "top3_rate": 0.28512396694214875,
+    "avg_finish": 6.214876033057851,
+    "win_score": 0.09697018207759465,
+    "top3_score": 0.2794571211008046,
+    "roi_win": 1.0450413223140496
+   },
+   {
+    "key": "6",
+    "n": 243,
+    "win": 12,
+    "top2": 30,
+    "top3": 49,
+    "win_rate": 0.04938271604938271,
+    "top3_rate": 0.20164609053497942,
+    "avg_finish": 6.954732510288066,
+    "win_score": 0.050974097735094294,
+    "top3_score": 0.20234891911943273,
+    "roi_win": 0.7679012345679013
+   },
+   {
+    "key": "7",
+    "n": 243,
+    "win": 10,
+    "top2": 23,
+    "top3": 38,
+    "win_rate": 0.0411522633744856,
+    "top3_rate": 0.15637860082304528,
+    "avg_finish": 7.292181069958848,
+    "win_score": 0.043369534997451706,
+    "top3_score": 0.1605238240623985,
+    "roi_win": 0.9090534979423869
+   },
+   {
+    "key": "8",
+    "n": 242,
+    "win": 6,
+    "top2": 16,
+    "top3": 31,
+    "win_rate": 0.024793388429752067,
+    "top3_rate": 0.128099173553719,
+    "avg_finish": 7.599173553719008,
+    "win_score": 0.02826789200125877,
+    "top3_score": 0.13441895316187333,
+    "roi_win": 0.740495867768595
+   },
+   {
+    "key": "9",
+    "n": 235,
+    "win": 5,
+    "top2": 16,
+    "top3": 28,
+    "win_rate": 0.02127659574468085,
+    "top3_rate": 0.11914893617021277,
+    "avg_finish": 7.868085106382979,
+    "win_score": 0.025122304722861952,
+    "top3_score": 0.1263441793271012,
+    "roi_win": 0.914468085106383
+   },
+   {
+    "key": "10",
+    "n": 226,
+    "win": 4,
+    "top2": 13,
+    "top3": 23,
+    "win_rate": 0.017699115044247787,
+    "top3_rate": 0.10176991150442478,
+    "avg_finish": 8.646017699115044,
+    "win_score": 0.021976372781828447,
+    "top3_score": 0.11064132409923094,
+    "roi_win": 0.7628318584070797
+   },
+   {
+    "key": "11",
+    "n": 205,
+    "win": 1,
+    "top2": 3,
+    "top3": 7,
+    "win_rate": 0.004878048780487805,
+    "top3_rate": 0.03414634146341464,
+    "avg_finish": 9.331707317073171,
+    "win_score": 0.010694167574799103,
+    "top3_score": 0.049856736570714724,
+    "roi_win": 0.44682926829268294
+   },
+   {
+    "key": "12",
+    "n": 181,
+    "win": 1,
+    "top2": 6,
+    "top3": 9,
+    "win_rate": 0.0055248618784530384,
+    "top3_rate": 0.049723756906077346,
+    "avg_finish": 9.607734806629834,
+    "win_score": 0.0119710831061184,
+    "top3_score": 0.06576002849955628,
+    "roi_win": 0.30994475138121547
+   },
+   {
+    "key": "13",
+    "n": 160,
+    "win": 1,
+    "top2": 3,
+    "top3": 4,
+    "win_rate": 0.00625,
+    "top3_rate": 0.025,
+    "avg_finish": 10.76875,
+    "win_score": 0.013367709468498879,
+    "top3_score": 0.04565425404672674,
+    "roi_win": 0.645625
+   },
+   {
+    "key": "14",
+    "n": 134,
+    "win": 0,
+    "top2": 0,
+    "top3": 4,
+    "win_rate": 0.0,
+    "top3_rate": 0.029850746268656716,
+    "avg_finish": 10.970149253731343,
+    "win_score": 0.009131088989154533,
+    "top3_score": 0.05336211511955073,
+    "roi_win": 0.0
+   },
+   {
+    "key": "15",
+    "n": 106,
+    "win": 0,
+    "top2": 0,
+    "top3": 1,
+    "win_rate": 0.0,
+    "top3_rate": 0.009433962264150943,
+    "avg_finish": 11.830188679245284,
+    "win_score": 0.011160219875633318,
+    "top3_score": 0.04141083911437153,
+    "roi_win": 0.0
+   },
+   {
+    "key": "16",
+    "n": 77,
+    "win": 0,
+    "top2": 0,
+    "top3": 0,
+    "win_rate": 0.0,
+    "top3_rate": 0.0,
+    "avg_finish": 12.480519480519481,
+    "win_score": 0.014496780457008227,
+    "top3_score": 0.04348212091145168,
+    "roi_win": 0.0
+   }
+  ],
+  "by_grade": [
+   {
+    "key": "1勝",
+    "n": 837,
+    "win": 69,
+    "top2": 138,
+    "top3": 207,
+    "win_rate": 0.08243727598566308,
+    "top3_rate": 0.24731182795698925,
+    "avg_finish": 6.7610513739546,
+    "win_score": 0.08215424469583407,
+    "top3_score": 0.24646180365042103,
+    "roi_win": 0.8360812425328554
+   },
+   {
+    "key": "新馬",
+    "n": 206,
+    "win": 17,
+    "top2": 34,
+    "top3": 51,
+    "win_rate": 0.0825242718446602,
+    "top3_rate": 0.24757281553398058,
+    "avg_finish": 6.757281553398058,
+    "win_score": 0.08144330842623805,
+    "top3_score": 0.24432639702836642,
+    "roi_win": 1.286893203883495
+   },
+   {
+    "key": "未勝利",
+    "n": 834,
+    "win": 64,
+    "top2": 128,
+    "top3": 192,
+    "win_rate": 0.07673860911270983,
+    "top3_rate": 0.2302158273381295,
+    "avg_finish": 7.2026378896882495,
+    "win_score": 0.0765880418083487,
+    "top3_score": 0.22976319171945062,
+    "roi_win": 0.6462829736211031
+   },
+   {
+    "key": "2勝",
+    "n": 525,
+    "win": 37,
+    "top2": 74,
+    "top3": 111,
+    "win_rate": 0.07047619047619047,
+    "top3_rate": 0.21142857142857144,
+    "avg_finish": 7.801904761904762,
+    "win_score": 0.07047006918225651,
+    "top3_score": 0.21140874445579966,
+    "roi_win": 0.532952380952381
+   },
+   {
+    "key": "OP",
+    "n": 176,
+    "win": 12,
+    "top2": 24,
+    "top3": 36,
+    "win_rate": 0.06818181818181818,
+    "top3_rate": 0.20454545454545456,
+    "avg_finish": 7.954545454545454,
+    "win_score": 0.0683989168588255,
+    "top3_score": 0.20519268228781026,
+    "roi_win": 0.39090909090909093
+   },
+   {
+    "key": "G2",
+    "n": 61,
+    "win": 4,
+    "top2": 8,
+    "top3": 12,
+    "win_rate": 0.06557377049180328,
+    "top3_rate": 0.19672131147540983,
+    "avg_finish": 8.147540983606557,
+    "win_score": 0.06674305807814565,
+    "top3_score": 0.2002193299803804,
+    "roi_win": 0.601639344262295
+   },
+   {
+    "key": "3勝",
+    "n": 398,
+    "win": 26,
+    "top2": 52,
+    "top3": 78,
+    "win_rate": 0.06532663316582915,
+    "top3_rate": 0.19597989949748743,
+    "avg_finish": 8.208542713567839,
+    "win_score": 0.06556504235485598,
+    "top3_score": 0.19669321944595888,
+    "roi_win": 0.5942211055276382
+   },
+   {
+    "key": "G1",
+    "n": 95,
+    "win": 6,
+    "top2": 12,
+    "top3": 18,
+    "win_rate": 0.06315789473684211,
+    "top3_rate": 0.18947368421052632,
+    "avg_finish": 8.421052631578947,
+    "win_score": 0.06440163221156346,
+    "top3_score": 0.19319796285574617,
+    "roi_win": 0.39789473684210525
+   },
+   {
+    "key": "G3",
+    "n": 95,
+    "win": 6,
+    "top2": 12,
+    "top3": 18,
+    "win_rate": 0.06315789473684211,
+    "top3_rate": 0.18947368421052632,
+    "avg_finish": 8.421052631578947,
+    "win_score": 0.06440163221156346,
+    "top3_score": 0.19319796285574617,
+    "roi_win": 0.3494736842105263
+   }
+  ],
+  "chaos": {
+   "fav_win_rate": 0.3729508196721312,
+   "longshot_win_rate": 0.16393442622950818,
+   "trifecta_median": null,
+   "score": 0.51
+  }
+ },
+ "race_name_profile": {
+  "race_name": "チャンピオンズＣ",
+  "runners": 0,
+  "years": [],
+  "by_frame": [],
+  "by_style": [],
+  "by_popularity": [],
+  "prev_grade": []
+ },
+ "pace": {
+  "label": "平均ペース",
+  "pressure": 0.421,
+  "nige": 0,
+  "senko": 8,
+  "known": 19,
+  "unknown": 0,
+  "favored_styles": [],
+  "comment": "極端な展開にはなりにくい。脚質より地力勝負。（逃げ0・先行8頭）"
+ },
+ "sex_age": {
+  "runners": 442,
+  "by_sex": [
+   {
+    "key": "牡",
+    "n": 385,
+    "win": 27,
+    "top2": 54,
+    "top3": 76,
+    "win_rate": 0.07012987012987013,
+    "top3_rate": 0.1974025974025974,
+    "avg_finish": 8.231168831168832,
+    "win_score": 0.07014284712408361,
+    "top3_score": 0.19837746648823187,
+    "roi_win": 0.5690909090909091
+   },
+   {
+    "key": "牝",
+    "n": 38,
+    "win": 1,
+    "top2": 2,
+    "top3": 6,
+    "win_rate": 0.02631578947368421,
+    "top3_rate": 0.15789473684210525,
+    "avg_finish": 8.789473684210526,
+    "win_score": 0.04572472877198084,
+    "top3_score": 0.18127424400906206,
+    "roi_win": 0.19210526315789472
+   },
+   {
+    "key": "セ",
+    "n": 19,
+    "win": 0,
+    "top2": 0,
+    "top3": 2,
+    "win_rate": 0.0,
+    "top3_rate": 0.10526315789473684,
+    "avg_finish": 11.0,
+    "win_score": 0.0430465623774428,
+    "top3_score": 0.16993160393094325,
+    "roi_win": 0.0
+   }
+  ],
+  "by_age": [
+   {
+    "key": "3",
+    "n": 13,
+    "win": 0,
+    "top2": 1,
+    "top3": 4,
+    "win_rate": 0.0,
+    "top3_rate": 0.3076923076923077,
+    "avg_finish": 7.461538461538462,
+    "win_score": 0.04905305945336505,
+    "top3_score": 0.24015461843293534,
+    "roi_win": 0.0
+   },
+   {
+    "key": "4",
+    "n": 80,
+    "win": 5,
+    "top2": 12,
+    "top3": 17,
+    "win_rate": 0.0625,
+    "top3_rate": 0.2125,
+    "avg_finish": 8.5,
+    "win_score": 0.06462983233176997,
+    "top3_score": 0.21206044175105654,
+    "roi_win": 0.44875
+   },
+   {
+    "key": "5",
+    "n": 104,
+    "win": 15,
+    "top2": 23,
+    "top3": 30,
+    "win_rate": 0.14423076923076922,
+    "top3_rate": 0.28846153846153844,
+    "avg_finish": 7.663461538461538,
+    "win_score": 0.1276812056454828,
+    "top3_score": 0.27109439248221057,
+    "roi_win": 0.9346153846153846
+   },
+   {
+    "key": "6",
+    "n": 114,
+    "win": 7,
+    "top2": 12,
+    "top3": 20,
+    "win_rate": 0.06140350877192982,
+    "top3_rate": 0.17543859649122806,
+    "avg_finish": 7.842105263157895,
+    "win_score": 0.06325889969787984,
+    "top3_score": 0.18282394855983486,
+    "roi_win": 0.7201754385964912
+   },
+   {
+    "key": "7",
+    "n": 77,
+    "win": 1,
+    "top2": 6,
+    "top3": 10,
+    "win_rate": 0.012987012987012988,
+    "top3_rate": 0.12987012987012986,
+    "avg_finish": 8.792207792207792,
+    "win_score": 0.02905870613546446,
+    "top3_score": 0.15258550086557215,
+    "roi_win": 0.14545454545454545
+   },
+   {
+    "key": "8",
+    "n": 41,
+    "win": 0,
+    "top2": 2,
+    "top3": 3,
+    "win_rate": 0.0,
+    "top3_rate": 0.07317073170731707,
+    "avg_finish": 9.902439024390244,
+    "win_score": 0.02970819093654503,
+    "top3_score": 0.13136124778332703,
+    "roi_win": 0.0
+   },
+   {
+    "key": "9",
+    "n": 9,
+    "win": 0,
+    "top2": 0,
+    "top3": 0,
+    "win_rate": 0.0,
+    "top3_rate": 0.0,
+    "avg_finish": 11.333333333333334,
+    "win_score": 0.054084142474223,
+    "top3_score": 0.16222175878503126,
+    "roi_win": 0.0
+   },
+   {
+    "key": "10",
+    "n": 1,
+    "win": 0,
+    "top2": 0,
+    "top3": 0,
+    "win_rate": 0.0,
+    "top3_rate": 0.0,
+    "avg_finish": 16.0,
+    "win_score": 0.068041340532087,
+    "top3_score": 0.20408543847149094,
+    "roi_win": 0.0
+   },
+   {
+    "key": "11",
+    "n": 1,
+    "win": 0,
+    "top2": 0,
+    "top3": 0,
+    "win_rate": 0.0,
+    "top3_rate": 0.0,
+    "avg_finish": 14.0,
+    "win_score": 0.068041340532087,
+    "top3_score": 0.20408543847149094,
+    "roi_win": 0.0
+   },
+   {
+    "key": "12",
+    "n": 1,
+    "win": 0,
+    "top2": 0,
+    "top3": 0,
+    "win_rate": 0.0,
+    "top3_rate": 0.0,
+    "avg_finish": 14.0,
+    "win_score": 0.068041340532087,
+    "top3_score": 0.20408543847149094,
+    "roi_win": 0.0
+   },
+   {
+    "key": "14",
+    "n": 1,
+    "win": 0,
+    "top2": 0,
+    "top3": 0,
+    "win_rate": 0.0,
+    "top3_rate": 0.0,
+    "avg_finish": 15.0,
+    "win_score": 0.068041340532087,
+    "top3_score": 0.20408543847149094,
+    "roi_win": 0.0
+   }
+  ]
+ },
+ "sleepers": [
+  {
+   "horse_no": 9,
+   "horse_name": "パイロマンサー",
+   "rank": 12,
+   "fit": 0.314,
+   "good": [
+    "距離帯 マイル(1401-1800)",
+    "1800m",
+    "ダート",
+    "左回り"
+   ],
+   "reason": "得意条件が4個そろう（距離帯 マイル(1401-1800)・1800m・ダート）"
+  },
+  {
+   "horse_no": 11,
+   "horse_name": "ハピ",
+   "rank": 9,
+   "fit": 0.247,
+   "good": [
+    "左回り",
+    "中京",
+    "G1実績"
+   ],
+   "reason": "得意条件が3個そろう（左回り・中京・G1実績）"
+  },
+  {
+   "horse_no": 2,
+   "horse_name": "ウィルソンテソーロ",
+   "rank": 7,
+   "fit": 0.245,
+   "good": [
+    "距離帯 マイル(1401-1800)",
+    "ダート",
+    "左回り",
+    "中京"
+   ],
+   "reason": "得意条件が5個そろう（距離帯 マイル(1401-1800)・ダート・左回り）"
+  },
+  {
+   "horse_no": 4,
+   "horse_name": "シルバーレシオ",
+   "rank": 11,
+   "fit": 0.235,
+   "good": [
+    "距離帯 マイル(1401-1800)",
+    "1800m",
+    "ダート"
+   ],
+   "reason": "得意条件が3個そろう（距離帯 マイル(1401-1800)・1800m・ダート）"
+  }
+ ],
+ "bets": {
+  "plans": [
+   {
+    "type": "馬連",
+    "targets": [
+     6,
+     8,
+     18,
+     14,
+     3
+    ],
+    "label": "6 → 8・18・14・3",
+    "reason": "◎ダブルハートボンドから4点流し（荒れ度51%）"
+   },
+   {
+    "type": "3連複",
+    "targets": [
+     6,
+     8,
+     18,
+     14,
+     3
+    ],
+    "label": "6 - 8・18・14・3 - 8・18・14・3",
+    "reason": "◎軸1頭、相手4頭のBOX（6点）"
+   }
+  ],
+  "axis": {
+   "horse_no": 6,
+   "horse_name": "ダブルハートボンド",
+   "win_prob": 0.1011
+  },
+  "has_odds": false,
+  "places": 3,
+  "ev_plans": false,
+  "note": "オッズ未取得のため期待値は出していません。スコア順の組み立てのみ。",
+  "rows": [
+   {
+    "horse_no": 6,
+    "horse_name": "ダブルハートボンド",
+    "score": 100.0,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.1011,
+    "top3_prob": 0.2889,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 8,
+    "horse_name": "ドンインザムード",
+    "score": 93.0,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0849,
+    "top3_prob": 0.2475,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 18,
+    "horse_name": "ルヴァレドクール",
+    "score": 88.6,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.076,
+    "top3_prob": 0.2241,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 14,
+    "horse_name": "ミッキーファイト",
+    "score": 86.9,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0729,
+    "top3_prob": 0.2156,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 3,
+    "horse_name": "カズタンジャー",
+    "score": 84.0,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0678,
+    "top3_prob": 0.2018,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 15,
+    "horse_name": "ムルソー",
+    "score": 83.5,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0669,
+    "top3_prob": 0.1995,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 2,
+    "horse_name": "ウィルソンテソーロ",
+    "score": 79.5,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0605,
+    "top3_prob": 0.1818,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 16,
+    "horse_name": "ラムジェット",
+    "score": 75.8,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0552,
+    "top3_prob": 0.1668,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 11,
+    "horse_name": "ハピ",
+    "score": 75.4,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0546,
+    "top3_prob": 0.1652,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 5,
+    "horse_name": "ダノンフィーゴ",
+    "score": 72.0,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0502,
+    "top3_prob": 0.1525,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 4,
+    "horse_name": "シルバーレシオ",
+    "score": 69.2,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0468,
+    "top3_prob": 0.1428,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 9,
+    "horse_name": "パイロマンサー",
+    "score": 66.0,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0432,
+    "top3_prob": 0.1323,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 12,
+    "horse_name": "ヘニーガイスト",
+    "score": 63.2,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0403,
+    "top3_prob": 0.1238,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 19,
+    "horse_name": "ロードクロンヌ",
+    "score": 61.2,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0383,
+    "top3_prob": 0.118,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 1,
+    "horse_name": "ヴァルツァーシャル",
+    "score": 60.1,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0373,
+    "top3_prob": 0.1149,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 13,
+    "horse_name": "ペリエール",
+    "score": 52.3,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0307,
+    "top3_prob": 0.0952,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 7,
+    "horse_name": "テンカジョウ",
+    "score": 49.3,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0285,
+    "top3_prob": 0.0886,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 10,
+    "horse_name": "バトルクライ",
+    "score": 47.7,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0273,
+    "top3_prob": 0.0852,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   },
+   {
+    "horse_no": 17,
+    "horse_name": "リビアングラス",
+    "score": 30.0,
+    "odds": null,
+    "popularity": null,
+    "win_prob": 0.0176,
+    "top3_prob": 0.0553,
+    "market_prob": null,
+    "ev": null,
+    "edge_ratio": null
+   }
+  ]
+ },
+ "predictions": [
+  {
+   "horse_id": "2021105700",
+   "horse_name": "ダブルハートボンド",
+   "fit": 0.221,
+   "fit_good": [
+    "距離帯 マイル(1401-1800)",
+    "1800m",
+    "ダート",
+    "左回り",
+    "中京"
+   ],
+   "fit_bad": [],
+   "horse_no": 6,
+   "frame": 3,
+   "jockey": "坂井",
+   "odds": null,
+   "popularity": null,
+   "main_style": "先行",
+   "career_n": 8,
+   "raw": 11.9266,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 2.303,
+     "n": 8,
+     "contrib": 6.908,
+     "note": "",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.964,
+     "n": 5,
+     "contrib": 1.392,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": 1.403,
+     "n": 3,
+     "contrib": 1.263,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "中京",
+     "edge": 0.194,
+     "n": 4,
+     "contrib": 0.755,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "左回り",
+     "edge": 0.218,
+     "n": 5,
+     "contrib": 0.595,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "G1実績",
+     "edge": 0.125,
+     "n": 2,
+     "contrib": 0.356,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "厩舎:大久保龍",
+     "edge": 0.461,
+     "n": 341,
+     "contrib": 0.277,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.317
+    },
+    {
+     "label": "脚質:先行",
+     "edge": 0.705,
+     "n": 609,
+     "contrib": 0.212,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.365
+    },
+    {
+     "label": "5歳",
+     "edge": 0.285,
+     "n": 104,
+     "contrib": 0.143,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.288
+    },
+    {
+     "label": "牝馬",
+     "edge": -0.14,
+     "n": 38,
+     "contrib": -0.07,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.158
+    },
+    {
+     "label": "枠3の有利不利",
+     "edge": 0.2,
+     "n": 372,
+     "contrib": 0.053,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.255
+    },
+    {
+     "label": "産駒:キズナ × マイル(1401-1800)",
+     "edge": 0.054,
+     "n": 1013,
+     "contrib": 0.014,
+     "note": "産駒の距離適性。自身8戦なので血統の重み×0.43",
+     "top3_rate": 0.403
+    },
+    {
+     "label": "母父:(米) × ダート",
+     "edge": 0.071,
+     "n": 2022,
+     "contrib": 0.012,
+     "note": "産駒の芝ダート適性。自身8戦なので血統の重み×0.43",
+     "top3_rate": 0.409
+    },
+    {
+     "label": "母父:(米) × マイル(1401-1800)",
+     "edge": 0.063,
+     "n": 3243,
+     "contrib": 0.011,
+     "note": "産駒の距離適性。自身8戦なので血統の重み×0.43",
+     "top3_rate": 0.406
+    },
+    {
+     "label": "産駒:キズナの強さ",
+     "edge": 0.028,
+     "n": 2513,
+     "contrib": 0.006,
+     "note": "産駒全体の成績。自身8戦なので血統の重み×0.43",
+     "top3_rate": 0.392
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.268,
+     "n": 8,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "1800m",
+     "edge": 0.254,
+     "n": 7,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "ダート",
+     "edge": 0.268,
+     "n": 8,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "坂井騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "産駒:キズナ × ダート",
+     "edge": -0.0,
+     "n": 443,
+     "contrib": -0.0,
+     "note": "産駒の芝ダート適性。自身8戦なので血統の重み×0.43",
+     "top3_rate": 0.381
+    },
+    {
+     "label": "母父:(米)の強さ",
+     "edge": 0.023,
+     "n": 8522,
+     "contrib": 0.0,
+     "note": "産駒全体の成績。自身8戦なので血統の重み×0.43",
+     "top3_rate": 0.391
+    },
+    {
+     "label": "長期休養明け(6ヶ月〜)(287日)",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    }
+   ],
+   "score": 100.0,
+   "mark": "◎",
+   "rank": 1,
+   "actual": null,
+   "thin": {
+    "flag": true,
+    "career_n": 8,
+    "thin_share": 0.13
+   }
+  },
+  {
+   "horse_id": "2022106942",
+   "horse_name": "ドンインザムード",
+   "fit": 0.191,
+   "fit_good": [
+    "ダート",
+    "左回り",
+    "中京",
+    "荻野極騎乗"
+   ],
+   "fit_bad": [],
+   "horse_no": 8,
+   "frame": 4,
+   "jockey": "荻野極",
+   "odds": null,
+   "popularity": null,
+   "main_style": "先行",
+   "career_n": 11,
+   "raw": 10.8659,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 1.98,
+     "n": 11,
+     "contrib": 5.939,
+     "note": "",
+     "top3_rate": 0.818
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.938,
+     "n": 5,
+     "contrib": 1.314,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "左回り",
+     "edge": 0.364,
+     "n": 8,
+     "contrib": 0.993,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "中京",
+     "edge": 0.222,
+     "n": 3,
+     "contrib": 0.865,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": 0.624,
+     "n": 1,
+     "contrib": 0.561,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "荻野極騎乗",
+     "edge": 0.296,
+     "n": 5,
+     "contrib": 0.519,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "休み明け(3〜6ヶ月)(133日)",
+     "edge": 0.392,
+     "n": 2,
+     "contrib": 0.235,
+     "note": "同じ間隔での過去成績",
+     "top3_rate": 0.5
+    },
+    {
+     "label": "脚質:先行",
+     "edge": 0.705,
+     "n": 609,
+     "contrib": 0.212,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.365
+    },
+    {
+     "label": "厩舎:今野貞一",
+     "edge": 0.177,
+     "n": 217,
+     "contrib": 0.106,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.253
+    },
+    {
+     "label": "産駒:アジアエクスプレス × ダート",
+     "edge": 0.188,
+     "n": 205,
+     "contrib": 0.04,
+     "note": "産駒の芝ダート適性。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.459
+    },
+    {
+     "label": "産駒:アジアエクスプレス × マイル(1401-1800)",
+     "edge": 0.142,
+     "n": 122,
+     "contrib": 0.03,
+     "note": "産駒の距離適性。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.443
+    },
+    {
+     "label": "牡馬",
+     "edge": -0.059,
+     "n": 385,
+     "contrib": -0.03,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.197
+    },
+    {
+     "label": "産駒:アジアエクスプレスの強さ",
+     "edge": 0.159,
+     "n": 267,
+     "contrib": 0.028,
+     "note": "産駒全体の成績。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.446
+    },
+    {
+     "label": "母父:Running Stag × ダート",
+     "edge": 0.188,
+     "n": 205,
+     "contrib": 0.026,
+     "note": "産駒の芝ダート適性。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.459
+    },
+    {
+     "label": "母父:Running Stag × マイル(1401-1800)",
+     "edge": 0.142,
+     "n": 122,
+     "contrib": 0.02,
+     "note": "産駒の距離適性。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.443
+    },
+    {
+     "label": "4歳",
+     "edge": 0.006,
+     "n": 80,
+     "contrib": 0.003,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.212
+    },
+    {
+     "label": "枠4の有利不利",
+     "edge": 0.009,
+     "n": 404,
+     "contrib": 0.002,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.213
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.08,
+     "n": 7,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.714
+    },
+    {
+     "label": "1800m",
+     "edge": -0.023,
+     "n": 5,
+     "contrib": -0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.6
+    },
+    {
+     "label": "ダート",
+     "edge": 0.208,
+     "n": 11,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.818
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "G1実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "母父:Running Stagの強さ",
+     "edge": 0.159,
+     "n": 267,
+     "contrib": 0.0,
+     "note": "産駒全体の成績。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.446
+    }
+   ],
+   "score": 93.0,
+   "mark": "○",
+   "rank": 2,
+   "actual": null,
+   "thin": {
+    "flag": false,
+    "career_n": 11,
+    "thin_share": 0.15
+   }
+  },
+  {
+   "horse_id": "2022100994",
+   "horse_name": "ルヴァレドクール",
+   "fit": 0.192,
+   "fit_good": [
+    "距離帯 マイル(1401-1800)",
+    "ダート",
+    "左回り"
+   ],
+   "fit_bad": [],
+   "horse_no": 18,
+   "frame": 8,
+   "jockey": "○○",
+   "odds": null,
+   "popularity": null,
+   "main_style": "先行",
+   "career_n": 10,
+   "raw": 10.1934,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 2.178,
+     "n": 10,
+     "contrib": 6.535,
+     "note": "",
+     "top3_rate": 0.9
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.967,
+     "n": 5,
+     "contrib": 1.402,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": 1.403,
+     "n": 3,
+     "contrib": 1.263,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "左回り",
+     "edge": 0.228,
+     "n": 10,
+     "contrib": 0.624,
+     "note": "※自身の平均比",
+     "top3_rate": 0.9
+    },
+    {
+     "label": "中3〜4週(22日)",
+     "edge": 0.624,
+     "n": 1,
+     "contrib": 0.374,
+     "note": "同じ間隔での過去成績",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "脚質:先行",
+     "edge": 0.705,
+     "n": 609,
+     "contrib": 0.212,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.365
+    },
+    {
+     "label": "斤量+1.0kg（前走57→今回58）",
+     "edge": -1.0,
+     "n": 1,
+     "contrib": -0.15,
+     "note": "前走比。軽くなれば加点"
+    },
+    {
+     "label": "セ馬",
+     "edge": -0.194,
+     "n": 19,
+     "contrib": -0.097,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.105
+    },
+    {
+     "label": "枠8の有利不利",
+     "edge": 0.104,
+     "n": 475,
+     "contrib": 0.027,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.234
+    },
+    {
+     "label": "4歳",
+     "edge": 0.006,
+     "n": 80,
+     "contrib": 0.003,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.212
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.228,
+     "n": 10,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.9
+    },
+    {
+     "label": "1800m",
+     "edge": 0.082,
+     "n": 1,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "ダート",
+     "edge": 0.228,
+     "n": 10,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.9
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "中京",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "G1実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "○○騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    }
+   ],
+   "score": 88.6,
+   "mark": "▲",
+   "rank": 3,
+   "actual": null,
+   "thin": {
+    "flag": false,
+    "career_n": 10,
+    "thin_share": 0.16
+   }
+  },
+  {
+   "horse_id": "2021105615",
+   "horse_name": "ミッキーファイト",
+   "fit": 0.22,
+   "fit_good": [
+    "距離帯 マイル(1401-1800)",
+    "1800m",
+    "ダート",
+    "左回り"
+   ],
+   "fit_bad": [],
+   "horse_no": 14,
+   "frame": 6,
+   "jockey": "戸崎圭",
+   "odds": null,
+   "popularity": null,
+   "main_style": "差し",
+   "career_n": 6,
+   "raw": 9.9257,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 2.041,
+     "n": 6,
+     "contrib": 6.123,
+     "note": "",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.947,
+     "n": 5,
+     "contrib": 1.342,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "左回り",
+     "edge": 0.21,
+     "n": 3,
+     "contrib": 0.573,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": 0.624,
+     "n": 1,
+     "contrib": 0.561,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "厩舎:田中博康",
+     "edge": 0.633,
+     "n": 241,
+     "contrib": 0.38,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.361
+    },
+    {
+     "label": "長期休養明け(6ヶ月〜)(596日)",
+     "edge": 0.624,
+     "n": 1,
+     "contrib": 0.374,
+     "note": "同じ間隔での過去成績",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "G1実績",
+     "edge": 0.093,
+     "n": 1,
+     "contrib": 0.267,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "5歳",
+     "edge": 0.285,
+     "n": 104,
+     "contrib": 0.143,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.288
+    },
+    {
+     "label": "枠6の有利不利",
+     "edge": 0.238,
+     "n": 448,
+     "contrib": 0.063,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.263
+    },
+    {
+     "label": "産駒:Drefong(米) × マイル(1401-1800)",
+     "edge": 0.132,
+     "n": 313,
+     "contrib": 0.04,
+     "note": "産駒の距離適性。自身6戦なので血統の重み×0.50",
+     "top3_rate": 0.435
+    },
+    {
+     "label": "牡馬",
+     "edge": -0.059,
+     "n": 385,
+     "contrib": -0.03,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.197
+    },
+    {
+     "label": "母父:Ghostzapper × マイル(1401-1800)",
+     "edge": 0.135,
+     "n": 333,
+     "contrib": 0.027,
+     "note": "産駒の距離適性。自身6戦なので血統の重み×0.50",
+     "top3_rate": 0.435
+    },
+    {
+     "label": "産駒:Drefong(米) × ダート",
+     "edge": 0.084,
+     "n": 405,
+     "contrib": 0.025,
+     "note": "産駒の芝ダート適性。自身6戦なので血統の重み×0.50",
+     "top3_rate": 0.415
+    },
+    {
+     "label": "母父:Ghostzapper × ダート",
+     "edge": 0.083,
+     "n": 432,
+     "contrib": 0.017,
+     "note": "産駒の芝ダート適性。自身6戦なので血統の重み×0.50",
+     "top3_rate": 0.414
+    },
+    {
+     "label": "脚質:差し",
+     "edge": 0.039,
+     "n": 1264,
+     "contrib": 0.012,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.219
+    },
+    {
+     "label": "産駒:Drefong(米)の強さ",
+     "edge": 0.042,
+     "n": 759,
+     "contrib": 0.01,
+     "note": "産駒全体の成績。自身6戦なので血統の重み×0.50",
+     "top3_rate": 0.398
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.28,
+     "n": 5,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "1800m",
+     "edge": 0.21,
+     "n": 3,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "ダート",
+     "edge": 0.305,
+     "n": 6,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "中京",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "戸崎圭騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "母父:Ghostzapperの強さ",
+     "edge": 0.041,
+     "n": 787,
+     "contrib": 0.0,
+     "note": "産駒全体の成績。自身6戦なので血統の重み×0.50",
+     "top3_rate": 0.398
+    }
+   ],
+   "score": 86.9,
+   "mark": "△",
+   "rank": 4,
+   "actual": null,
+   "thin": {
+    "flag": true,
+    "career_n": 6,
+    "thin_share": 0.18
+   }
+  },
+  {
+   "horse_id": "2021101259",
+   "horse_name": "カズタンジャー",
+   "fit": -0.006,
+   "fit_good": [
+    "ダート",
+    "左回り",
+    "中京"
+   ],
+   "fit_bad": [
+    "距離帯 マイル(1401-1800)",
+    "1800m"
+   ],
+   "horse_no": 3,
+   "frame": 2,
+   "jockey": "○○",
+   "odds": null,
+   "popularity": null,
+   "main_style": "差し",
+   "career_n": 20,
+   "raw": 9.4885,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 1.666,
+     "n": 20,
+     "contrib": 4.997,
+     "note": "",
+     "top3_rate": 0.65
+    },
+    {
+     "label": "中京",
+     "edge": 0.346,
+     "n": 4,
+     "contrib": 1.35,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "中5〜10週(71日)",
+     "edge": 1.938,
+     "n": 8,
+     "contrib": 1.163,
+     "note": "同じ間隔での過去成績",
+     "top3_rate": 0.875
+    },
+    {
+     "label": "左回り",
+     "edge": 0.342,
+     "n": 8,
+     "contrib": 0.935,
+     "note": "※自身の平均比",
+     "top3_rate": 0.875
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.714,
+     "n": 5,
+     "contrib": 0.642,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": 0.218,
+     "n": 3,
+     "contrib": 0.196,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 0.333
+    },
+    {
+     "label": "5歳",
+     "edge": 0.285,
+     "n": 104,
+     "contrib": 0.143,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.288
+    },
+    {
+     "label": "産駒:ドレフォン × ダート",
+     "edge": 0.443,
+     "n": 19,
+     "contrib": 0.061,
+     "note": "産駒の芝ダート適性。自身20戦なので血統の重み×0.23",
+     "top3_rate": 0.684
+    },
+    {
+     "label": "産駒:ドレフォンの強さ",
+     "edge": 0.402,
+     "n": 20,
+     "contrib": 0.046,
+     "note": "産駒全体の成績。自身20戦なので血統の重み×0.23",
+     "top3_rate": 0.65
+    },
+    {
+     "label": "厩舎:新谷功一",
+     "edge": -0.076,
+     "n": 213,
+     "contrib": -0.046,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.192
+    },
+    {
+     "label": "母父:Ghostzapper (米) × ダート",
+     "edge": 0.443,
+     "n": 19,
+     "contrib": 0.041,
+     "note": "産駒の芝ダート適性。自身20戦なので血統の重み×0.23",
+     "top3_rate": 0.684
+    },
+    {
+     "label": "牡馬",
+     "edge": -0.059,
+     "n": 385,
+     "contrib": -0.03,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.197
+    },
+    {
+     "label": "産駒:ドレフォン × マイル(1401-1800)",
+     "edge": -0.211,
+     "n": 4,
+     "contrib": -0.029,
+     "note": "産駒の距離適性。自身20戦なので血統の重み×0.23",
+     "top3_rate": 0.0
+    },
+    {
+     "label": "枠2の有利不利",
+     "edge": 0.102,
+     "n": 351,
+     "contrib": 0.027,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.234
+    },
+    {
+     "label": "母父:Ghostzapper (米) × マイル(1401-1800)",
+     "edge": -0.211,
+     "n": 4,
+     "contrib": -0.019,
+     "note": "産駒の距離適性。自身20戦なので血統の重み×0.23",
+     "top3_rate": 0.0
+    },
+    {
+     "label": "脚質:差し",
+     "edge": 0.039,
+     "n": 1264,
+     "contrib": 0.012,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.219
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": -0.444,
+     "n": 4,
+     "contrib": -0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.0
+    },
+    {
+     "label": "1800m",
+     "edge": -0.444,
+     "n": 4,
+     "contrib": -0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.0
+    },
+    {
+     "label": "ダート",
+     "edge": 0.172,
+     "n": 19,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.684
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "G1実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "○○騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "母父:Ghostzapper (米)の強さ",
+     "edge": 0.402,
+     "n": 20,
+     "contrib": 0.0,
+     "note": "産駒全体の成績。自身20戦なので血統の重み×0.23",
+     "top3_rate": 0.65
+    }
+   ],
+   "score": 84.0,
+   "mark": "☆",
+   "rank": 5,
+   "actual": null,
+   "thin": {
+    "flag": false,
+    "career_n": 20,
+    "thin_share": 0.02
+   }
+  },
+  {
+   "horse_id": "2021103020",
+   "horse_name": "ムルソー",
+   "fit": 0.189,
+   "fit_good": [
+    "距離帯 マイル(1401-1800)",
+    "1800m",
+    "ダート"
+   ],
+   "fit_bad": [],
+   "horse_no": 15,
+   "frame": 7,
+   "jockey": "松山",
+   "odds": null,
+   "popularity": null,
+   "main_style": "先行",
+   "career_n": 11,
+   "raw": 9.4113,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 1.683,
+     "n": 11,
+     "contrib": 5.05,
+     "note": "",
+     "top3_rate": 0.727
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.957,
+     "n": 5,
+     "contrib": 1.37,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": 1.069,
+     "n": 2,
+     "contrib": 0.962,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "中京",
+     "edge": 0.128,
+     "n": 1,
+     "contrib": 0.499,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "長期休養明け(6ヶ月〜)(232日)",
+     "edge": 0.624,
+     "n": 1,
+     "contrib": 0.374,
+     "note": "同じ間隔での過去成績",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "左回り",
+     "edge": 0.128,
+     "n": 1,
+     "contrib": 0.349,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "厩舎:池江泰寿",
+     "edge": 0.488,
+     "n": 446,
+     "contrib": 0.293,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.321
+    },
+    {
+     "label": "脚質:先行",
+     "edge": 0.705,
+     "n": 609,
+     "contrib": 0.212,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.365
+    },
+    {
+     "label": "斤量+1.0kg（前走57→今回58）",
+     "edge": -1.0,
+     "n": 1,
+     "contrib": -0.15,
+     "note": "前走比。軽くなれば加点"
+    },
+    {
+     "label": "5歳",
+     "edge": 0.285,
+     "n": 104,
+     "contrib": 0.143,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.288
+    },
+    {
+     "label": "産駒:レイデオロ × ダート",
+     "edge": 0.556,
+     "n": 30,
+     "contrib": 0.118,
+     "note": "産駒の芝ダート適性。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.7
+    },
+    {
+     "label": "産駒:レイデオロ × マイル(1401-1800)",
+     "edge": 0.33,
+     "n": 146,
+     "contrib": 0.07,
+     "note": "産駒の距離適性。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.521
+    },
+    {
+     "label": "母父:シンボリクリスエス × ダート",
+     "edge": 0.49,
+     "n": 32,
+     "contrib": 0.069,
+     "note": "産駒の芝ダート適性。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.656
+    },
+    {
+     "label": "産駒:レイデオロの強さ",
+     "edge": 0.345,
+     "n": 339,
+     "contrib": 0.061,
+     "note": "産駒全体の成績。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.519
+    },
+    {
+     "label": "母父:シンボリクリスエス × マイル(1401-1800)",
+     "edge": 0.314,
+     "n": 148,
+     "contrib": 0.044,
+     "note": "産駒の距離適性。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.514
+    },
+    {
+     "label": "牡馬",
+     "edge": -0.059,
+     "n": 385,
+     "contrib": -0.03,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.197
+    },
+    {
+     "label": "枠7の有利不利",
+     "edge": -0.086,
+     "n": 469,
+     "contrib": -0.023,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.192
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.207,
+     "n": 5,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.8
+    },
+    {
+     "label": "1800m",
+     "edge": 0.207,
+     "n": 5,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.8
+    },
+    {
+     "label": "ダート",
+     "edge": 0.276,
+     "n": 10,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.8
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "G1実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "松山騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "母父:シンボリクリスエスの強さ",
+     "edge": 0.312,
+     "n": 358,
+     "contrib": 0.0,
+     "note": "産駒全体の成績。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.506
+    }
+   ],
+   "score": 83.5,
+   "mark": "",
+   "rank": 6,
+   "actual": null,
+   "thin": {
+    "flag": false,
+    "career_n": 11,
+    "thin_share": 0.23
+   }
+  },
+  {
+   "horse_id": "2019102383",
+   "horse_name": "ウィルソンテソーロ",
+   "fit": 0.245,
+   "fit_good": [
+    "距離帯 マイル(1401-1800)",
+    "ダート",
+    "左回り",
+    "中京",
+    "G1実績"
+   ],
+   "fit_bad": [],
+   "horse_no": 2,
+   "frame": 1,
+   "jockey": "川田",
+   "odds": null,
+   "popularity": null,
+   "main_style": "先行",
+   "career_n": 13,
+   "raw": 8.8008,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 1.385,
+     "n": 13,
+     "contrib": 4.156,
+     "note": "",
+     "top3_rate": 0.615
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.866,
+     "n": 5,
+     "contrib": 1.099,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "中京",
+     "edge": 0.218,
+     "n": 4,
+     "contrib": 0.851,
+     "note": "※自身の平均比",
+     "top3_rate": 0.75
+    },
+    {
+     "label": "G1実績",
+     "edge": 0.295,
+     "n": 5,
+     "contrib": 0.844,
+     "note": "※自身の平均比",
+     "top3_rate": 0.8
+    },
+    {
+     "label": "長期休養明け(6ヶ月〜)(287日)",
+     "edge": 1.136,
+     "n": 4,
+     "contrib": 0.682,
+     "note": "同じ間隔での過去成績",
+     "top3_rate": 0.75
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": 0.609,
+     "n": 4,
+     "contrib": 0.548,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 0.5
+    },
+    {
+     "label": "左回り",
+     "edge": 0.182,
+     "n": 11,
+     "contrib": 0.498,
+     "note": "※自身の平均比",
+     "top3_rate": 0.636
+    },
+    {
+     "label": "脚質:先行",
+     "edge": 0.705,
+     "n": 609,
+     "contrib": 0.212,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.365
+    },
+    {
+     "label": "7歳",
+     "edge": -0.276,
+     "n": 77,
+     "contrib": -0.138,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.13
+    },
+    {
+     "label": "厩舎:高木登",
+     "edge": 0.118,
+     "n": 332,
+     "contrib": 0.071,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.238
+    },
+    {
+     "label": "牡馬",
+     "edge": -0.059,
+     "n": 385,
+     "contrib": -0.03,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.197
+    },
+    {
+     "label": "産駒:キタサンブラック × ダート",
+     "edge": -0.126,
+     "n": 161,
+     "contrib": -0.024,
+     "note": "産駒の芝ダート適性。自身13戦なので血統の重み×0.32",
+     "top3_rate": 0.329
+    },
+    {
+     "label": "産駒:キタサンブラックの強さ",
+     "edge": 0.139,
+     "n": 960,
+     "contrib": 0.022,
+     "note": "産駒全体の成績。自身13戦なので血統の重み×0.32",
+     "top3_rate": 0.435
+    },
+    {
+     "label": "産駒:キタサンブラック × マイル(1401-1800)",
+     "edge": 0.096,
+     "n": 381,
+     "contrib": 0.018,
+     "note": "産駒の距離適性。自身13戦なので血統の重み×0.32",
+     "top3_rate": 0.42
+    },
+    {
+     "label": "母父:サクラバクシンオー × ダート",
+     "edge": -0.116,
+     "n": 165,
+     "contrib": -0.015,
+     "note": "産駒の芝ダート適性。自身13戦なので血統の重み×0.32",
+     "top3_rate": 0.333
+    },
+    {
+     "label": "母父:サクラバクシンオー × マイル(1401-1800)",
+     "edge": 0.08,
+     "n": 392,
+     "contrib": 0.01,
+     "note": "産駒の距離適性。自身13戦なので血統の重み×0.32",
+     "top3_rate": 0.413
+    },
+    {
+     "label": "枠1の有利不利",
+     "edge": -0.015,
+     "n": 323,
+     "contrib": -0.004,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.207
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.23,
+     "n": 12,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.667
+    },
+    {
+     "label": "1800m",
+     "edge": 0.149,
+     "n": 8,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.625
+    },
+    {
+     "label": "ダート",
+     "edge": 0.394,
+     "n": 10,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.8
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "川田騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "母父:サクラバクシンオーの強さ",
+     "edge": 0.133,
+     "n": 995,
+     "contrib": 0.0,
+     "note": "産駒全体の成績。自身13戦なので血統の重み×0.32",
+     "top3_rate": 0.433
+    }
+   ],
+   "score": 79.5,
+   "mark": "",
+   "rank": 7,
+   "actual": null,
+   "thin": {
+    "flag": false,
+    "career_n": 13,
+    "thin_share": 0.0
+   }
+  },
+  {
+   "horse_id": "2021106640",
+   "horse_name": "ラムジェット",
+   "fit": 0.15,
+   "fit_good": [
+    "ダート",
+    "左回り",
+    "中京"
+   ],
+   "fit_bad": [],
+   "horse_no": 16,
+   "frame": 7,
+   "jockey": "三浦",
+   "odds": null,
+   "popularity": null,
+   "main_style": "追込",
+   "career_n": 10,
+   "raw": 8.2429,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 1.23,
+     "n": 10,
+     "contrib": 3.69,
+     "note": "",
+     "top3_rate": 0.6
+    },
+    {
+     "label": "中京",
+     "edge": 0.422,
+     "n": 3,
+     "contrib": 1.647,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "中5〜10週(71日)",
+     "edge": 1.136,
+     "n": 4,
+     "contrib": 0.682,
+     "note": "同じ間隔での過去成績",
+     "top3_rate": 0.75
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.724,
+     "n": 5,
+     "contrib": 0.671,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "左回り",
+     "edge": 0.228,
+     "n": 6,
+     "contrib": 0.622,
+     "note": "※自身の平均比",
+     "top3_rate": 0.667
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": 0.624,
+     "n": 1,
+     "contrib": 0.561,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "斤量-1.0kg（前走59→今回58）",
+     "edge": 1.0,
+     "n": 1,
+     "contrib": 0.15,
+     "note": "前走比。軽くなれば加点"
+    },
+    {
+     "label": "5歳",
+     "edge": 0.285,
+     "n": 104,
+     "contrib": 0.143,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.288
+    },
+    {
+     "label": "脚質:追込",
+     "edge": -0.38,
+     "n": 1151,
+     "contrib": -0.114,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.129
+    },
+    {
+     "label": "厩舎:松永幹夫",
+     "edge": 0.158,
+     "n": 389,
+     "contrib": 0.095,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.247
+    },
+    {
+     "label": "G1実績",
+     "edge": 0.018,
+     "n": 2,
+     "contrib": 0.052,
+     "note": "※自身の平均比",
+     "top3_rate": 0.5
+    },
+    {
+     "label": "産駒:Majestic Warrior(米) × ダート",
+     "edge": 0.183,
+     "n": 208,
+     "contrib": 0.041,
+     "note": "産駒の芝ダート適性。自身10戦なので血統の重み×0.38",
+     "top3_rate": 0.457
+    },
+    {
+     "label": "牡馬",
+     "edge": -0.059,
+     "n": 385,
+     "contrib": -0.03,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.197
+    },
+    {
+     "label": "産駒:Majestic Warrior(米)の強さ",
+     "edge": 0.145,
+     "n": 284,
+     "contrib": 0.027,
+     "note": "産駒全体の成績。自身10戦なので血統の重み×0.38",
+     "top3_rate": 0.44
+    },
+    {
+     "label": "枠7の有利不利",
+     "edge": -0.086,
+     "n": 469,
+     "contrib": -0.023,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.192
+    },
+    {
+     "label": "産駒:Majestic Warrior(米) × マイル(1401-1800)",
+     "edge": 0.067,
+     "n": 139,
+     "contrib": 0.015,
+     "note": "産駒の距離適性。自身10戦なので血統の重み×0.38",
+     "top3_rate": 0.41
+    },
+    {
+     "label": "母父:Seeking the Gold × ダート",
+     "edge": 0.07,
+     "n": 239,
+     "contrib": 0.01,
+     "note": "産駒の芝ダート適性。自身10戦なので血統の重み×0.38",
+     "top3_rate": 0.41
+    },
+    {
+     "label": "母父:Seeking the Gold × マイル(1401-1800)",
+     "edge": 0.02,
+     "n": 177,
+     "contrib": 0.003,
+     "note": "産駒の距離適性。自身10戦なので血統の重み×0.38",
+     "top3_rate": 0.39
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.028,
+     "n": 4,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.5
+    },
+    {
+     "label": "1800m",
+     "edge": 0.018,
+     "n": 2,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.5
+    },
+    {
+     "label": "ダート",
+     "edge": 0.184,
+     "n": 10,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.6
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "三浦騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "母父:Seeking the Goldの強さ",
+     "edge": 0.051,
+     "n": 418,
+     "contrib": 0.0,
+     "note": "産駒全体の成績。自身10戦なので血統の重み×0.38",
+     "top3_rate": 0.402
+    }
+   ],
+   "score": 75.8,
+   "mark": "",
+   "rank": 8,
+   "actual": null,
+   "thin": {
+    "flag": false,
+    "career_n": 10,
+    "thin_share": 0.29
+   }
+  },
+  {
+   "horse_id": "2019100630",
+   "horse_name": "ハピ",
+   "fit": 0.247,
+   "fit_good": [
+    "左回り",
+    "中京",
+    "G1実績"
+   ],
+   "fit_bad": [],
+   "horse_no": 11,
+   "frame": 5,
+   "jockey": "○○",
+   "odds": null,
+   "popularity": null,
+   "main_style": "追込",
+   "career_n": 28,
+   "raw": 8.1826,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 1.02,
+     "n": 28,
+     "contrib": 3.059,
+     "note": "",
+     "top3_rate": 0.464
+    },
+    {
+     "label": "中京",
+     "edge": 0.395,
+     "n": 7,
+     "contrib": 1.541,
+     "note": "※自身の平均比",
+     "top3_rate": 0.714
+    },
+    {
+     "label": "左回り",
+     "edge": 0.531,
+     "n": 9,
+     "contrib": 1.45,
+     "note": "※自身の平均比",
+     "top3_rate": 0.778
+    },
+    {
+     "label": "G1実績",
+     "edge": 0.225,
+     "n": 1,
+     "contrib": 0.643,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": 0.712,
+     "n": 9,
+     "contrib": 0.641,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 0.444
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.676,
+     "n": 5,
+     "contrib": 0.528,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "中5〜10週(71日)",
+     "edge": 0.673,
+     "n": 15,
+     "contrib": 0.404,
+     "note": "同じ間隔での過去成績",
+     "top3_rate": 0.4
+    },
+    {
+     "label": "厩舎:大久保龍",
+     "edge": 0.461,
+     "n": 341,
+     "contrib": 0.277,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.317
+    },
+    {
+     "label": "7歳",
+     "edge": -0.276,
+     "n": 77,
+     "contrib": -0.138,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.13
+    },
+    {
+     "label": "脚質:追込",
+     "edge": -0.38,
+     "n": 1151,
+     "contrib": -0.114,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.129
+    },
+    {
+     "label": "斤量+0.5kg（前走58→今回58）",
+     "edge": -0.5,
+     "n": 1,
+     "contrib": -0.075,
+     "note": "前走比。軽くなれば加点"
+    },
+    {
+     "label": "牡馬",
+     "edge": -0.059,
+     "n": 385,
+     "contrib": -0.03,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.197
+    },
+    {
+     "label": "枠5の有利不利",
+     "edge": -0.071,
+     "n": 425,
+     "contrib": -0.019,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.195
+    },
+    {
+     "label": "産駒:キズナ × マイル(1401-1800)",
+     "edge": 0.054,
+     "n": 1013,
+     "contrib": 0.006,
+     "note": "産駒の距離適性。自身28戦なので血統の重み×0.18",
+     "top3_rate": 0.403
+    },
+    {
+     "label": "母父:(米) × ダート",
+     "edge": 0.071,
+     "n": 2022,
+     "contrib": 0.005,
+     "note": "産駒の芝ダート適性。自身28戦なので血統の重み×0.18",
+     "top3_rate": 0.409
+    },
+    {
+     "label": "母父:(米) × マイル(1401-1800)",
+     "edge": 0.063,
+     "n": 3243,
+     "contrib": 0.004,
+     "note": "産駒の距離適性。自身28戦なので血統の重み×0.18",
+     "top3_rate": 0.406
+    },
+    {
+     "label": "産駒:キズナの強さ",
+     "edge": 0.028,
+     "n": 2513,
+     "contrib": 0.002,
+     "note": "産駒全体の成績。自身28戦なので血統の重み×0.18",
+     "top3_rate": 0.392
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.089,
+     "n": 19,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.474
+    },
+    {
+     "label": "1800m",
+     "edge": 0.136,
+     "n": 18,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.5
+    },
+    {
+     "label": "ダート",
+     "edge": 0.106,
+     "n": 25,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.48
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "○○騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "産駒:キズナ × ダート",
+     "edge": -0.0,
+     "n": 443,
+     "contrib": -0.0,
+     "note": "産駒の芝ダート適性。自身28戦なので血統の重み×0.18",
+     "top3_rate": 0.381
+    },
+    {
+     "label": "母父:(米)の強さ",
+     "edge": 0.023,
+     "n": 8522,
+     "contrib": 0.0,
+     "note": "産駒全体の成績。自身28戦なので血統の重み×0.18",
+     "top3_rate": 0.391
+    }
+   ],
+   "score": 75.4,
+   "mark": "",
+   "rank": 9,
+   "actual": null,
+   "thin": {
+    "flag": false,
+    "career_n": 28,
+    "thin_share": 0.08
+   }
+  },
+  {
+   "horse_id": "2022100623",
+   "horse_name": "ダノンフィーゴ",
+   "fit": 0.048,
+   "fit_good": [
+    "ダート"
+   ],
+   "fit_bad": [
+    "距離帯 マイル(1401-1800)"
+   ],
+   "horse_no": 5,
+   "frame": 3,
+   "jockey": "岩田望",
+   "odds": null,
+   "popularity": null,
+   "main_style": "差し",
+   "career_n": 11,
+   "raw": 7.6641,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 1.683,
+     "n": 11,
+     "contrib": 5.05,
+     "note": "",
+     "top3_rate": 0.727
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.764,
+     "n": 5,
+     "contrib": 0.792,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": 0.624,
+     "n": 1,
+     "contrib": 0.561,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "厩舎:友道康夫",
+     "edge": 0.563,
+     "n": 502,
+     "contrib": 0.338,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.337
+    },
+    {
+     "label": "左回り",
+     "edge": 0.097,
+     "n": 6,
+     "contrib": 0.265,
+     "note": "※自身の平均比",
+     "top3_rate": 0.667
+    },
+    {
+     "label": "中京",
+     "edge": 0.067,
+     "n": 3,
+     "contrib": 0.26,
+     "note": "※自身の平均比",
+     "top3_rate": 0.667
+    },
+    {
+     "label": "休み明け(3〜6ヶ月)(133日)",
+     "edge": 0.392,
+     "n": 2,
+     "contrib": 0.235,
+     "note": "同じ間隔での過去成績",
+     "top3_rate": 0.5
+    },
+    {
+     "label": "枠3の有利不利",
+     "edge": 0.2,
+     "n": 372,
+     "contrib": 0.053,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.255
+    },
+    {
+     "label": "産駒:Into Mischief × ダート",
+     "edge": 0.21,
+     "n": 84,
+     "contrib": 0.044,
+     "note": "産駒の芝ダート適性。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.476
+    },
+    {
+     "label": "母父:Tricky Creek × ダート",
+     "edge": 0.256,
+     "n": 95,
+     "contrib": 0.036,
+     "note": "産駒の芝ダート適性。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.495
+    },
+    {
+     "label": "産駒:Into Mischiefの強さ",
+     "edge": 0.195,
+     "n": 105,
+     "contrib": 0.034,
+     "note": "産駒全体の成績。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.467
+    },
+    {
+     "label": "牡馬",
+     "edge": -0.059,
+     "n": 385,
+     "contrib": -0.03,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.197
+    },
+    {
+     "label": "母父:Tricky Creek × マイル(1401-1800)",
+     "edge": 0.098,
+     "n": 44,
+     "contrib": 0.014,
+     "note": "産駒の距離適性。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.432
+    },
+    {
+     "label": "脚質:差し",
+     "edge": 0.039,
+     "n": 1264,
+     "contrib": 0.012,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.219
+    },
+    {
+     "label": "産駒:Into Mischief × マイル(1401-1800)",
+     "edge": -0.019,
+     "n": 35,
+     "contrib": -0.004,
+     "note": "産駒の距離適性。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.371
+    },
+    {
+     "label": "4歳",
+     "edge": 0.006,
+     "n": 80,
+     "contrib": 0.003,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.212
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": -0.167,
+     "n": 1,
+     "contrib": -0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.0
+    },
+    {
+     "label": "1800m",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "ダート",
+     "edge": 0.196,
+     "n": 11,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.727
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "G1実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "岩田望騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "母父:Tricky Creekの強さ",
+     "edge": 0.235,
+     "n": 116,
+     "contrib": 0.0,
+     "note": "産駒全体の成績。自身11戦なので血統の重み×0.35",
+     "top3_rate": 0.483
+    }
+   ],
+   "score": 72.0,
+   "mark": "",
+   "rank": 10,
+   "actual": null,
+   "thin": {
+    "flag": false,
+    "career_n": 11,
+    "thin_share": 0.14
+   }
+  },
+  {
+   "horse_id": "2023107043",
+   "horse_name": "シルバーレシオ",
+   "fit": 0.235,
+   "fit_good": [
+    "距離帯 マイル(1401-1800)",
+    "1800m",
+    "ダート"
+   ],
+   "fit_bad": [],
+   "horse_no": 4,
+   "frame": 2,
+   "jockey": "Ｃデムー",
+   "odds": null,
+   "popularity": null,
+   "main_style": "追込",
+   "career_n": 7,
+   "raw": 7.2358,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 1.392,
+     "n": 7,
+     "contrib": 4.177,
+     "note": "",
+     "top3_rate": 0.714
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.936,
+     "n": 5,
+     "contrib": 1.307,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": 1.136,
+     "n": 4,
+     "contrib": 1.023,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 0.75
+    },
+    {
+     "label": "産駒:ルヴァンスレーヴ × マイル(1401-1800)",
+     "edge": 0.624,
+     "n": 62,
+     "contrib": 0.173,
+     "note": "産駒の距離適性。自身7戦なので血統の重み×0.46",
+     "top3_rate": 0.677
+    },
+    {
+     "label": "厩舎:野中賢二",
+     "edge": 0.283,
+     "n": 204,
+     "contrib": 0.17,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.279
+    },
+    {
+     "label": "産駒:ルヴァンスレーヴ × ダート",
+     "edge": 0.467,
+     "n": 72,
+     "contrib": 0.129,
+     "note": "産駒の芝ダート適性。自身7戦なので血統の重み×0.46",
+     "top3_rate": 0.597
+    },
+    {
+     "label": "母父:ネオユニヴァース × マイル(1401-1800)",
+     "edge": 0.624,
+     "n": 62,
+     "contrib": 0.115,
+     "note": "産駒の距離適性。自身7戦なので血統の重み×0.46",
+     "top3_rate": 0.677
+    },
+    {
+     "label": "脚質:追込",
+     "edge": -0.38,
+     "n": 1151,
+     "contrib": -0.114,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.129
+    },
+    {
+     "label": "産駒:ルヴァンスレーヴの強さ",
+     "edge": 0.445,
+     "n": 77,
+     "contrib": 0.103,
+     "note": "産駒全体の成績。自身7戦なので血統の重み×0.46",
+     "top3_rate": 0.584
+    },
+    {
+     "label": "母父:ネオユニヴァース × ダート",
+     "edge": 0.467,
+     "n": 72,
+     "contrib": 0.086,
+     "note": "産駒の芝ダート適性。自身7戦なので血統の重み×0.46",
+     "top3_rate": 0.597
+    },
+    {
+     "label": "3歳",
+     "edge": 0.139,
+     "n": 13,
+     "contrib": 0.069,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.308
+    },
+    {
+     "label": "牡馬",
+     "edge": -0.059,
+     "n": 385,
+     "contrib": -0.03,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.197
+    },
+    {
+     "label": "枠2の有利不利",
+     "edge": 0.102,
+     "n": 351,
+     "contrib": 0.027,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.234
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.175,
+     "n": 6,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.667
+    },
+    {
+     "label": "1800m",
+     "edge": 0.175,
+     "n": 6,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.667
+    },
+    {
+     "label": "ダート",
+     "edge": 0.355,
+     "n": 6,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.833
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "左回り",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "中京",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "G1実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "Ｃデムー騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "母父:ネオユニヴァースの強さ",
+     "edge": 0.445,
+     "n": 77,
+     "contrib": 0.0,
+     "note": "産駒全体の成績。自身7戦なので血統の重み×0.46",
+     "top3_rate": 0.584
+    },
+    {
+     "label": "長期休養明け(6ヶ月〜)(218日)",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    }
+   ],
+   "score": 69.2,
+   "mark": "",
+   "rank": 11,
+   "actual": null,
+   "thin": {
+    "flag": true,
+    "career_n": 7,
+    "thin_share": 0.0
+   }
+  },
+  {
+   "horse_id": "2023101134",
+   "horse_name": "パイロマンサー",
+   "fit": 0.314,
+   "fit_good": [
+    "距離帯 マイル(1401-1800)",
+    "1800m",
+    "ダート",
+    "左回り"
+   ],
+   "fit_bad": [],
+   "horse_no": 9,
+   "frame": 4,
+   "jockey": "ルメール",
+   "odds": null,
+   "popularity": null,
+   "main_style": "先行",
+   "career_n": 3,
+   "raw": 6.7454,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 1.403,
+     "n": 3,
+     "contrib": 4.21,
+     "note": "",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "近況(3走)",
+     "edge": 0.965,
+     "n": 3,
+     "contrib": 1.394,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "左回り",
+     "edge": 0.162,
+     "n": 1,
+     "contrib": 0.443,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "厩舎:吉村圭司",
+     "edge": 0.527,
+     "n": 235,
+     "contrib": 0.316,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.336
+    },
+    {
+     "label": "脚質:先行",
+     "edge": 0.705,
+     "n": 609,
+     "contrib": 0.212,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.365
+    },
+    {
+     "label": "3歳",
+     "edge": 0.139,
+     "n": 13,
+     "contrib": 0.069,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.308
+    },
+    {
+     "label": "産駒:Pyro(米) × マイル(1401-1800)",
+     "edge": 0.105,
+     "n": 110,
+     "contrib": 0.042,
+     "note": "産駒の距離適性。自身3戦なので血統の重み×0.67",
+     "top3_rate": 0.427
+    },
+    {
+     "label": "産駒:Pyro(米) × ダート",
+     "edge": 0.08,
+     "n": 176,
+     "contrib": 0.032,
+     "note": "産駒の芝ダート適性。自身3戦なので血統の重み×0.67",
+     "top3_rate": 0.415
+    },
+    {
+     "label": "牡馬",
+     "edge": -0.059,
+     "n": 385,
+     "contrib": -0.03,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.197
+    },
+    {
+     "label": "母父:Wild Again × ダート",
+     "edge": 0.078,
+     "n": 349,
+     "contrib": 0.021,
+     "note": "産駒の芝ダート適性。自身3戦なので血統の重み×0.67",
+     "top3_rate": 0.413
+    },
+    {
+     "label": "母父:Wild Again × マイル(1401-1800)",
+     "edge": 0.079,
+     "n": 441,
+     "contrib": 0.021,
+     "note": "産駒の距離適性。自身3戦なので血統の重み×0.67",
+     "top3_rate": 0.413
+    },
+    {
+     "label": "産駒:Pyro(米)の強さ",
+     "edge": 0.038,
+     "n": 214,
+     "contrib": 0.013,
+     "note": "産駒全体の成績。自身3戦なので血統の重み×0.67",
+     "top3_rate": 0.397
+    },
+    {
+     "label": "枠4の有利不利",
+     "edge": 0.009,
+     "n": 404,
+     "contrib": 0.002,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.213
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.365,
+     "n": 3,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "1800m",
+     "edge": 0.365,
+     "n": 3,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "ダート",
+     "edge": 0.365,
+     "n": 3,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "中京",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "G1実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "ルメール騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "母父:Wild Againの強さ",
+     "edge": 0.016,
+     "n": 1003,
+     "contrib": 0.0,
+     "note": "産駒全体の成績。自身3戦なので血統の重み×0.67",
+     "top3_rate": 0.388
+    },
+    {
+     "label": "休み明け(3〜6ヶ月)(119日)",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    }
+   ],
+   "score": 66.0,
+   "mark": "",
+   "rank": 12,
+   "actual": null,
+   "thin": {
+    "flag": true,
+    "career_n": 3,
+    "thin_share": 0.89
+   }
+  },
+  {
+   "horse_id": "2022104865",
+   "horse_name": "ヘニーガイスト",
+   "fit": 0.136,
+   "fit_good": [
+    "距離帯 マイル(1401-1800)",
+    "ダート",
+    "左回り"
+   ],
+   "fit_bad": [
+    "中京"
+   ],
+   "horse_no": 12,
+   "frame": 6,
+   "jockey": "○○",
+   "odds": null,
+   "popularity": null,
+   "main_style": "差し",
+   "career_n": 7,
+   "raw": 6.3261,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 1.392,
+     "n": 7,
+     "contrib": 4.177,
+     "note": "",
+     "top3_rate": 0.714
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.93,
+     "n": 5,
+     "contrib": 1.289,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": 1.069,
+     "n": 2,
+     "contrib": 0.962,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "中京",
+     "edge": -0.167,
+     "n": 1,
+     "contrib": -0.65,
+     "note": "※自身の平均比",
+     "top3_rate": 0.0
+    },
+    {
+     "label": "左回り",
+     "edge": 0.175,
+     "n": 6,
+     "contrib": 0.479,
+     "note": "※自身の平均比",
+     "top3_rate": 0.667
+    },
+    {
+     "label": "厩舎:加藤征弘",
+     "edge": 0.286,
+     "n": 340,
+     "contrib": 0.171,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.276
+    },
+    {
+     "label": "斤量+1.0kg（前走57→今回58）",
+     "edge": -1.0,
+     "n": 1,
+     "contrib": -0.15,
+     "note": "前走比。軽くなれば加点"
+    },
+    {
+     "label": "枠6の有利不利",
+     "edge": 0.238,
+     "n": 448,
+     "contrib": 0.063,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.263
+    },
+    {
+     "label": "牡馬",
+     "edge": -0.059,
+     "n": 385,
+     "contrib": -0.03,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.197
+    },
+    {
+     "label": "脚質:差し",
+     "edge": 0.039,
+     "n": 1264,
+     "contrib": 0.012,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.219
+    },
+    {
+     "label": "4歳",
+     "edge": 0.006,
+     "n": 80,
+     "contrib": 0.003,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.212
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.293,
+     "n": 5,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.8
+    },
+    {
+     "label": "1800m",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "ダート",
+     "edge": 0.243,
+     "n": 7,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.714
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "G1実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "○○騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "中3〜4週(22日)",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    }
+   ],
+   "score": 63.2,
+   "mark": "",
+   "rank": 13,
+   "actual": null,
+   "thin": {
+    "flag": true,
+    "career_n": 7,
+    "thin_share": 0.13
+   }
+  },
+  {
+   "horse_id": "2021100169",
+   "horse_name": "ロードクロンヌ",
+   "fit": 0.14,
+   "fit_good": [
+    "距離帯 マイル(1401-1800)",
+    "1800m",
+    "ダート"
+   ],
+   "fit_bad": [
+    "左回り",
+    "G1実績"
+   ],
+   "horse_no": 19,
+   "frame": 8,
+   "jockey": "横山和",
+   "odds": null,
+   "popularity": null,
+   "main_style": "先行",
+   "career_n": 16,
+   "raw": 6.0212,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 1.722,
+     "n": 16,
+     "contrib": 5.166,
+     "note": "",
+     "top3_rate": 0.688
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.813,
+     "n": 5,
+     "contrib": 0.938,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "G1実績",
+     "edge": -0.167,
+     "n": 1,
+     "contrib": -0.477,
+     "note": "※自身の平均比",
+     "top3_rate": 0.0
+    },
+    {
+     "label": "左回り",
+     "edge": -0.167,
+     "n": 1,
+     "contrib": -0.455,
+     "note": "※自身の平均比",
+     "top3_rate": 0.0
+    },
+    {
+     "label": "脚質:先行",
+     "edge": 0.705,
+     "n": 609,
+     "contrib": 0.212,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.365
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": 0.218,
+     "n": 3,
+     "contrib": 0.196,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 0.333
+    },
+    {
+     "label": "厩舎:四位洋文",
+     "edge": 0.286,
+     "n": 174,
+     "contrib": 0.172,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.282
+    },
+    {
+     "label": "5歳",
+     "edge": 0.285,
+     "n": 104,
+     "contrib": 0.143,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.288
+    },
+    {
+     "label": "産駒:リオンディーズ × マイル(1401-1800)",
+     "edge": 0.35,
+     "n": 297,
+     "contrib": 0.057,
+     "note": "産駒の距離適性。自身16戦なので血統の重み×0.27",
+     "top3_rate": 0.522
+    },
+    {
+     "label": "産駒:リオンディーズ × ダート",
+     "edge": 0.242,
+     "n": 130,
+     "contrib": 0.04,
+     "note": "産駒の芝ダート適性。自身16戦なので血統の重み×0.27",
+     "top3_rate": 0.485
+    },
+    {
+     "label": "牡馬",
+     "edge": -0.059,
+     "n": 385,
+     "contrib": -0.03,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.197
+    },
+    {
+     "label": "枠8の有利不利",
+     "edge": 0.104,
+     "n": 475,
+     "contrib": 0.027,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.234
+    },
+    {
+     "label": "母父:スペシャルウィーク × マイル(1401-1800)",
+     "edge": 0.174,
+     "n": 1152,
+     "contrib": 0.019,
+     "note": "産駒の距離適性。自身16戦なので血統の重み×0.27",
+     "top3_rate": 0.449
+    },
+    {
+     "label": "産駒:リオンディーズの強さ",
+     "edge": 0.136,
+     "n": 665,
+     "contrib": 0.018,
+     "note": "産駒全体の成績。自身16戦なので血統の重み×0.27",
+     "top3_rate": 0.435
+    },
+    {
+     "label": "母父:スペシャルウィーク × ダート",
+     "edge": -0.053,
+     "n": 294,
+     "contrib": -0.006,
+     "note": "産駒の芝ダート適性。自身16戦なので血統の重み×0.27",
+     "top3_rate": 0.361
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.262,
+     "n": 10,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.8
+    },
+    {
+     "label": "1800m",
+     "edge": 0.371,
+     "n": 5,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "ダート",
+     "edge": 0.401,
+     "n": 11,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.909
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "中京",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "横山和騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "母父:スペシャルウィークの強さ",
+     "edge": 0.069,
+     "n": 2524,
+     "contrib": 0.0,
+     "note": "産駒全体の成績。自身16戦なので血統の重み×0.27",
+     "top3_rate": 0.408
+    },
+    {
+     "label": "長期休養明け(6ヶ月〜)(197日)",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    }
+   ],
+   "score": 61.2,
+   "mark": "",
+   "rank": 14,
+   "actual": null,
+   "thin": {
+    "flag": false,
+    "career_n": 16,
+    "thin_share": 0.03
+   }
+  },
+  {
+   "horse_id": "2019102437",
+   "horse_name": "ヴァルツァーシャル",
+   "fit": 0.095,
+   "fit_good": [
+    "1800m",
+    "斎藤新騎乗"
+   ],
+   "fit_bad": [],
+   "horse_no": 1,
+   "frame": 1,
+   "jockey": "斎藤新",
+   "odds": null,
+   "popularity": null,
+   "main_style": "追込",
+   "career_n": 28,
+   "raw": 5.8416,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 1.163,
+     "n": 28,
+     "contrib": 3.49,
+     "note": "",
+     "top3_rate": 0.5
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.853,
+     "n": 5,
+     "contrib": 1.058,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": 0.844,
+     "n": 8,
+     "contrib": 0.759,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 0.5
+    },
+    {
+     "label": "斎藤新騎乗",
+     "edge": 0.286,
+     "n": 4,
+     "contrib": 0.502,
+     "note": "※自身の平均比",
+     "top3_rate": 0.75
+    },
+    {
+     "label": "中5〜10週(71日)",
+     "edge": 0.81,
+     "n": 3,
+     "contrib": 0.486,
+     "note": "同じ間隔での過去成績",
+     "top3_rate": 0.667
+    },
+    {
+     "label": "左回り",
+     "edge": -0.113,
+     "n": 13,
+     "contrib": -0.309,
+     "note": "※自身の平均比",
+     "top3_rate": 0.385
+    },
+    {
+     "label": "7歳",
+     "edge": -0.276,
+     "n": 77,
+     "contrib": -0.138,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.13
+    },
+    {
+     "label": "脚質:追込",
+     "edge": -0.38,
+     "n": 1151,
+     "contrib": -0.114,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.129
+    },
+    {
+     "label": "斤量-0.5kg（前走58→今回58）",
+     "edge": 0.5,
+     "n": 1,
+     "contrib": 0.075,
+     "note": "前走比。軽くなれば加点"
+    },
+    {
+     "label": "厩舎:高木登",
+     "edge": 0.118,
+     "n": 332,
+     "contrib": 0.071,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.238
+    },
+    {
+     "label": "牡馬",
+     "edge": -0.059,
+     "n": 385,
+     "contrib": -0.03,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.197
+    },
+    {
+     "label": "産駒:Makfi(英) × マイル(1401-1800)",
+     "edge": -0.206,
+     "n": 93,
+     "contrib": -0.022,
+     "note": "産駒の距離適性。自身28戦なので血統の重み×0.18",
+     "top3_rate": 0.29
+    },
+    {
+     "label": "産駒:Makfi(英) × ダート",
+     "edge": 0.193,
+     "n": 92,
+     "contrib": 0.02,
+     "note": "産駒の芝ダート適性。自身28戦なので血統の重み×0.18",
+     "top3_rate": 0.467
+    },
+    {
+     "label": "母父:Green Desert × マイル(1401-1800)",
+     "edge": -0.206,
+     "n": 93,
+     "contrib": -0.015,
+     "note": "産駒の距離適性。自身28戦なので血統の重み×0.18",
+     "top3_rate": 0.29
+    },
+    {
+     "label": "母父:Green Desert × ダート",
+     "edge": 0.193,
+     "n": 92,
+     "contrib": 0.014,
+     "note": "産駒の芝ダート適性。自身28戦なので血統の重み×0.18",
+     "top3_rate": 0.467
+    },
+    {
+     "label": "枠1の有利不利",
+     "edge": -0.015,
+     "n": 323,
+     "contrib": -0.004,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.207
+    },
+    {
+     "label": "産駒:Makfi(英)の強さ",
+     "edge": -0.024,
+     "n": 266,
+     "contrib": -0.002,
+     "note": "産駒全体の成績。自身28戦なので血統の重み×0.18",
+     "top3_rate": 0.372
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": -0.049,
+     "n": 21,
+     "contrib": -0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.429
+    },
+    {
+     "label": "1800m",
+     "edge": 0.272,
+     "n": 11,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.636
+    },
+    {
+     "label": "ダート",
+     "edge": 0.081,
+     "n": 28,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.5
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "中京",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "G1実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "母父:Green Desertの強さ",
+     "edge": -0.024,
+     "n": 266,
+     "contrib": -0.0,
+     "note": "産駒全体の成績。自身28戦なので血統の重み×0.18",
+     "top3_rate": 0.372
+    }
+   ],
+   "score": 60.1,
+   "mark": "",
+   "rank": 15,
+   "actual": null,
+   "thin": {
+    "flag": false,
+    "career_n": 28,
+    "thin_share": 0.09
+   }
+  },
+  {
+   "horse_id": "2020101874",
+   "horse_name": "ペリエール",
+   "fit": -0.093,
+   "fit_good": [],
+   "fit_bad": [
+    "1800m",
+    "中京",
+    "G1実績"
+   ],
+   "horse_no": 13,
+   "frame": 6,
+   "jockey": "武豊",
+   "odds": null,
+   "popularity": null,
+   "main_style": "差し",
+   "career_n": 18,
+   "raw": 4.6661,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 1.485,
+     "n": 18,
+     "contrib": 4.456,
+     "note": "",
+     "top3_rate": 0.611
+    },
+    {
+     "label": "中京",
+     "edge": -0.286,
+     "n": 2,
+     "contrib": -1.114,
+     "note": "※自身の平均比",
+     "top3_rate": 0.0
+    },
+    {
+     "label": "休み明け(3〜6ヶ月)(120日)",
+     "edge": 1.546,
+     "n": 10,
+     "contrib": 0.928,
+     "note": "同じ間隔での過去成績",
+     "top3_rate": 0.7
+    },
+    {
+     "label": "G1実績",
+     "edge": -0.286,
+     "n": 2,
+     "contrib": -0.817,
+     "note": "※自身の平均比",
+     "top3_rate": 0.0
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": 0.624,
+     "n": 1,
+     "contrib": 0.561,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.617,
+     "n": 5,
+     "contrib": 0.352,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "厩舎:黒岩陽一",
+     "edge": 0.252,
+     "n": 225,
+     "contrib": 0.151,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.271
+    },
+    {
+     "label": "6歳",
+     "edge": -0.133,
+     "n": 114,
+     "contrib": -0.067,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.175
+    },
+    {
+     "label": "枠6の有利不利",
+     "edge": 0.238,
+     "n": 448,
+     "contrib": 0.063,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.263
+    },
+    {
+     "label": "左回り",
+     "edge": 0.02,
+     "n": 13,
+     "contrib": 0.054,
+     "note": "※自身の平均比",
+     "top3_rate": 0.538
+    },
+    {
+     "label": "産駒:Henny Hughes(米) × マイル(1401-1800)",
+     "edge": 0.241,
+     "n": 358,
+     "contrib": 0.036,
+     "note": "産駒の距離適性。自身18戦なので血統の重み×0.25",
+     "top3_rate": 0.478
+    },
+    {
+     "label": "産駒:Henny Hughes(米) × ダート",
+     "edge": 0.219,
+     "n": 554,
+     "contrib": 0.033,
+     "note": "産駒の芝ダート適性。自身18戦なので血統の重み×0.25",
+     "top3_rate": 0.468
+    },
+    {
+     "label": "牡馬",
+     "edge": -0.059,
+     "n": 385,
+     "contrib": -0.03,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.197
+    },
+    {
+     "label": "母父:Meadowlake × ダート",
+     "edge": 0.182,
+     "n": 605,
+     "contrib": 0.018,
+     "note": "産駒の芝ダート適性。自身18戦なので血統の重み×0.25",
+     "top3_rate": 0.453
+    },
+    {
+     "label": "産駒:Henny Hughes(米)の強さ",
+     "edge": 0.128,
+     "n": 637,
+     "contrib": 0.016,
+     "note": "産駒全体の成績。自身18戦なので血統の重み×0.25",
+     "top3_rate": 0.432
+    },
+    {
+     "label": "母父:Meadowlake × マイル(1401-1800)",
+     "edge": 0.145,
+     "n": 483,
+     "contrib": 0.015,
+     "note": "産駒の距離適性。自身18戦なので血統の重み×0.25",
+     "top3_rate": 0.439
+    },
+    {
+     "label": "脚質:差し",
+     "edge": 0.039,
+     "n": 1264,
+     "contrib": 0.012,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.219
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.147,
+     "n": 16,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.625
+    },
+    {
+     "label": "1800m",
+     "edge": -0.286,
+     "n": 2,
+     "contrib": -0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.0
+    },
+    {
+     "label": "ダート",
+     "edge": 0.13,
+     "n": 18,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.611
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "武豊騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "母父:Meadowlakeの強さ",
+     "edge": 0.047,
+     "n": 903,
+     "contrib": 0.0,
+     "note": "産駒全体の成績。自身18戦なので血統の重み×0.25",
+     "top3_rate": 0.4
+    }
+   ],
+   "score": 52.3,
+   "mark": "",
+   "rank": 16,
+   "actual": null,
+   "thin": {
+    "flag": false,
+    "career_n": 18,
+    "thin_share": 0.08
+   }
+  },
+  {
+   "horse_id": "2021102729",
+   "horse_name": "テンカジョウ",
+   "fit": 0.062,
+   "fit_good": [
+    "距離帯 マイル(1401-1800)",
+    "1800m",
+    "ダート"
+   ],
+   "fit_bad": [
+    "左回り",
+    "中京",
+    "G1実績"
+   ],
+   "horse_no": 7,
+   "frame": 3,
+   "jockey": "池添",
+   "odds": null,
+   "popularity": null,
+   "main_style": "追込",
+   "career_n": 5,
+   "raw": 4.2081,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 1.397,
+     "n": 5,
+     "contrib": 4.19,
+     "note": "",
+     "top3_rate": 0.8
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.826,
+     "n": 5,
+     "contrib": 0.978,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "中京",
+     "edge": -0.167,
+     "n": 1,
+     "contrib": -0.65,
+     "note": "※自身の平均比",
+     "top3_rate": 0.0
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": 0.624,
+     "n": 1,
+     "contrib": 0.561,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "G1実績",
+     "edge": -0.167,
+     "n": 1,
+     "contrib": -0.477,
+     "note": "※自身の平均比",
+     "top3_rate": 0.0
+    },
+    {
+     "label": "左回り",
+     "edge": -0.167,
+     "n": 1,
+     "contrib": -0.455,
+     "note": "※自身の平均比",
+     "top3_rate": 0.0
+    },
+    {
+     "label": "5歳",
+     "edge": 0.285,
+     "n": 104,
+     "contrib": 0.143,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.288
+    },
+    {
+     "label": "脚質:追込",
+     "edge": -0.38,
+     "n": 1151,
+     "contrib": -0.114,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.129
+    },
+    {
+     "label": "長期休養明け(6ヶ月〜)(364日)",
+     "edge": -0.167,
+     "n": 1,
+     "contrib": -0.1,
+     "note": "同じ間隔での過去成績",
+     "top3_rate": 0.0
+    },
+    {
+     "label": "牝馬",
+     "edge": -0.14,
+     "n": 38,
+     "contrib": -0.07,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.158
+    },
+    {
+     "label": "枠3の有利不利",
+     "edge": 0.2,
+     "n": 372,
+     "contrib": 0.053,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.255
+    },
+    {
+     "label": "産駒:Thunder Snow(愛) × マイル(1401-1800)",
+     "edge": 0.148,
+     "n": 30,
+     "contrib": 0.049,
+     "note": "産駒の距離適性。自身5戦なので血統の重み×0.55",
+     "top3_rate": 0.467
+    },
+    {
+     "label": "産駒:Thunder Snow(愛) × ダート",
+     "edge": 0.141,
+     "n": 28,
+     "contrib": 0.046,
+     "note": "産駒の芝ダート適性。自身5戦なので血統の重み×0.55",
+     "top3_rate": 0.464
+    },
+    {
+     "label": "産駒:Thunder Snow(愛)の強さ",
+     "edge": 0.091,
+     "n": 66,
+     "contrib": 0.025,
+     "note": "産駒全体の成績。自身5戦なので血統の重み×0.55",
+     "top3_rate": 0.424
+    },
+    {
+     "label": "母父:Dubai Destination × ダート",
+     "edge": 0.115,
+     "n": 29,
+     "contrib": 0.025,
+     "note": "産駒の芝ダート適性。自身5戦なので血統の重み×0.55",
+     "top3_rate": 0.448
+    },
+    {
+     "label": "母父:Dubai Destination × マイル(1401-1800)",
+     "edge": 0.054,
+     "n": 39,
+     "contrib": 0.012,
+     "note": "産駒の距離適性。自身5戦なので血統の重み×0.55",
+     "top3_rate": 0.41
+    },
+    {
+     "label": "厩舎:岡田稲男",
+     "edge": -0.011,
+     "n": 197,
+     "contrib": -0.007,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.208
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.291,
+     "n": 5,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.8
+    },
+    {
+     "label": "1800m",
+     "edge": 0.291,
+     "n": 5,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.8
+    },
+    {
+     "label": "ダート",
+     "edge": 0.291,
+     "n": 5,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.8
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "池添騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "母父:Dubai Destinationの強さ",
+     "edge": -0.024,
+     "n": 89,
+     "contrib": -0.0,
+     "note": "産駒全体の成績。自身5戦なので血統の重み×0.55",
+     "top3_rate": 0.371
+    }
+   ],
+   "score": 49.3,
+   "mark": "",
+   "rank": 17,
+   "actual": null,
+   "thin": {
+    "flag": true,
+    "career_n": 5,
+    "thin_share": 0.09
+   }
+  },
+  {
+   "horse_id": "2019103879",
+   "horse_name": "バトルクライ",
+   "fit": 0.135,
+   "fit_good": [
+    "ダート",
+    "左回り"
+   ],
+   "fit_bad": [],
+   "horse_no": 10,
+   "frame": 5,
+   "jockey": "原",
+   "odds": null,
+   "popularity": null,
+   "main_style": "差し",
+   "career_n": 30,
+   "raw": 3.9604,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 0.904,
+     "n": 30,
+     "contrib": 2.712,
+     "note": "",
+     "top3_rate": 0.433
+    },
+    {
+     "label": "左回り",
+     "edge": 0.196,
+     "n": 20,
+     "contrib": 0.535,
+     "note": "※自身の平均比",
+     "top3_rate": 0.5
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.643,
+     "n": 5,
+     "contrib": 0.428,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "中京",
+     "edge": 0.109,
+     "n": 4,
+     "contrib": 0.425,
+     "note": "※自身の平均比",
+     "top3_rate": 0.5
+    },
+    {
+     "label": "休み明け(3〜6ヶ月)(133日)",
+     "edge": 0.317,
+     "n": 6,
+     "contrib": 0.19,
+     "note": "同じ間隔での過去成績",
+     "top3_rate": 0.333
+    },
+    {
+     "label": "斤量+1.0kg（前走57→今回58）",
+     "edge": -1.0,
+     "n": 1,
+     "contrib": -0.15,
+     "note": "前走比。軽くなれば加点"
+    },
+    {
+     "label": "7歳",
+     "edge": -0.276,
+     "n": 77,
+     "contrib": -0.138,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.13
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": -0.114,
+     "n": 6,
+     "contrib": -0.103,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 0.167
+    },
+    {
+     "label": "厩舎:高木登",
+     "edge": 0.118,
+     "n": 332,
+     "contrib": 0.071,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.238
+    },
+    {
+     "label": "牡馬",
+     "edge": -0.059,
+     "n": 385,
+     "contrib": -0.03,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.197
+    },
+    {
+     "label": "枠5の有利不利",
+     "edge": -0.071,
+     "n": 425,
+     "contrib": -0.019,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.195
+    },
+    {
+     "label": "脚質:差し",
+     "edge": 0.039,
+     "n": 1264,
+     "contrib": 0.012,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.219
+    },
+    {
+     "label": "産駒:イスラボニータ × マイル(1401-1800)",
+     "edge": 0.09,
+     "n": 280,
+     "contrib": 0.009,
+     "note": "産駒の距離適性。自身30戦なので血統の重み×0.17",
+     "top3_rate": 0.418
+    },
+    {
+     "label": "母父:Cozzene × マイル(1401-1800)",
+     "edge": 0.083,
+     "n": 277,
+     "contrib": 0.006,
+     "note": "産駒の距離適性。自身30戦なので血統の重み×0.17",
+     "top3_rate": 0.415
+    },
+    {
+     "label": "産駒:イスラボニータの強さ",
+     "edge": 0.065,
+     "n": 604,
+     "contrib": 0.005,
+     "note": "産駒全体の成績。自身30戦なので血統の重み×0.17",
+     "top3_rate": 0.407
+    },
+    {
+     "label": "産駒:イスラボニータ × ダート",
+     "edge": 0.039,
+     "n": 128,
+     "contrib": 0.004,
+     "note": "産駒の芝ダート適性。自身30戦なので血統の重み×0.17",
+     "top3_rate": 0.398
+    },
+    {
+     "label": "母父:Cozzene × ダート",
+     "edge": 0.039,
+     "n": 128,
+     "contrib": 0.003,
+     "note": "産駒の芝ダート適性。自身30戦なので血統の重み×0.17",
+     "top3_rate": 0.398
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.027,
+     "n": 12,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.417
+    },
+    {
+     "label": "1800m",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "ダート",
+     "edge": 0.206,
+     "n": 26,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 0.5
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "G1実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "原騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "母父:Cozzeneの強さ",
+     "edge": 0.06,
+     "n": 600,
+     "contrib": 0.0,
+     "note": "産駒全体の成績。自身30戦なので血統の重み×0.17",
+     "top3_rate": 0.405
+    }
+   ],
+   "score": 47.7,
+   "mark": "",
+   "rank": 18,
+   "actual": null,
+   "thin": {
+    "flag": false,
+    "career_n": 30,
+    "thin_share": 0.0
+   }
+  },
+  {
+   "horse_id": "2020105633",
+   "horse_name": "リビアングラス",
+   "fit": 0.1,
+   "fit_good": [
+    "左回り",
+    "中京"
+   ],
+   "fit_bad": [
+    "G1実績"
+   ],
+   "horse_no": 17,
+   "frame": 8,
+   "jockey": "○○",
+   "odds": null,
+   "popularity": null,
+   "main_style": "先行",
+   "career_n": 24,
+   "raw": 1.2627,
+   "reasons": [
+    {
+     "label": "左回り",
+     "edge": 0.356,
+     "n": 4,
+     "contrib": 0.971,
+     "note": "※自身の平均比",
+     "top3_rate": 0.5
+    },
+    {
+     "label": "総合力",
+     "edge": 0.317,
+     "n": 24,
+     "contrib": 0.951,
+     "note": "",
+     "top3_rate": 0.292
+    },
+    {
+     "label": "中京",
+     "edge": 0.229,
+     "n": 2,
+     "contrib": 0.892,
+     "note": "※自身の平均比",
+     "top3_rate": 0.5
+    },
+    {
+     "label": "G1実績",
+     "edge": -0.286,
+     "n": 2,
+     "contrib": -0.817,
+     "note": "※自身の平均比",
+     "top3_rate": 0.0
+    },
+    {
+     "label": "近況(5走)",
+     "edge": 0.384,
+     "n": 5,
+     "contrib": -0.348,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "平均ペース実績",
+     "edge": -0.251,
+     "n": 8,
+     "contrib": -0.226,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 0.125
+    },
+    {
+     "label": "脚質:先行",
+     "edge": 0.705,
+     "n": 609,
+     "contrib": 0.212,
+     "note": "このコースでの脚質傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.365
+    },
+    {
+     "label": "斤量+1.0kg（前走57→今回58）",
+     "edge": -1.0,
+     "n": 1,
+     "contrib": -0.15,
+     "note": "前走比。軽くなれば加点"
+    },
+    {
+     "label": "中5〜10週(63日)",
+     "edge": -0.251,
+     "n": 8,
+     "contrib": -0.15,
+     "note": "同じ間隔での過去成績",
+     "top3_rate": 0.125
+    },
+    {
+     "label": "6歳",
+     "edge": -0.133,
+     "n": 114,
+     "contrib": -0.067,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.175
+    },
+    {
+     "label": "牡馬",
+     "edge": -0.059,
+     "n": 385,
+     "contrib": -0.03,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.197
+    },
+    {
+     "label": "枠8の有利不利",
+     "edge": 0.104,
+     "n": 475,
+     "contrib": 0.027,
+     "note": "このコースでの枠傾向。244レースから。信頼度×0.75",
+     "top3_rate": 0.234
+    },
+    {
+     "label": "厩舎:矢作芳人",
+     "edge": -0.039,
+     "n": 697,
+     "contrib": -0.023,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.202
+    },
+    {
+     "label": "産駒:キズナ × マイル(1401-1800)",
+     "edge": 0.054,
+     "n": 1013,
+     "contrib": 0.007,
+     "note": "産駒の距離適性。自身24戦なので血統の重み×0.20",
+     "top3_rate": 0.403
+    },
+    {
+     "label": "母父:(米) × ダート",
+     "edge": 0.071,
+     "n": 2022,
+     "contrib": 0.006,
+     "note": "産駒の芝ダート適性。自身24戦なので血統の重み×0.20",
+     "top3_rate": 0.409
+    },
+    {
+     "label": "母父:(米) × マイル(1401-1800)",
+     "edge": 0.063,
+     "n": 3243,
+     "contrib": 0.005,
+     "note": "産駒の距離適性。自身24戦なので血統の重み×0.20",
+     "top3_rate": 0.406
+    },
+    {
+     "label": "産駒:キズナの強さ",
+     "edge": 0.028,
+     "n": 2513,
+     "contrib": 0.003,
+     "note": "産駒全体の成績。自身24戦なので血統の重み×0.20",
+     "top3_rate": 0.392
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "1800m",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "ダート",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "○○騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "チャンピオンズＣ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "産駒:キズナ × ダート",
+     "edge": -0.0,
+     "n": 443,
+     "contrib": -0.0,
+     "note": "産駒の芝ダート適性。自身24戦なので血統の重み×0.20",
+     "top3_rate": 0.381
+    },
+    {
+     "label": "母父:(米)の強さ",
+     "edge": 0.023,
+     "n": 8522,
+     "contrib": 0.0,
+     "note": "産駒全体の成績。自身24戦なので血統の重み×0.20",
+     "top3_rate": 0.391
+    }
+   ],
+   "score": 30.0,
+   "mark": "",
+   "rank": 19,
+   "actual": null,
+   "thin": {
+    "flag": false,
+    "career_n": 24,
+    "thin_share": 0.29
+   }
+  }
+ ],
+ "verdict": {
+  "chaos_score": 0.51,
+  "comment": "標準的。ヒモに中穴を1〜2頭。 (1番人気勝率 37% / 6番人気以下の勝率 16%)"
+ },
+ "draw_pending": true,
+ "market": null
+}
