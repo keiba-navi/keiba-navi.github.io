@@ -4812,5 +4812,66 @@
   ],
   "hon_zone": "2-3人気",
   "source": "roisim.py --grade G1,G2,G3 --since 2024-01-01 (354レース, 生成2026-10-05)"
+ },
+ "result": {
+  "source": "予想時の印（predictions_log）",
+  "top3": [
+   {
+    "finish": 1,
+    "horse_no": 11,
+    "horse_name": "ミッキーファイト",
+    "my_rank": 4,
+    "my_mark": "△",
+    "popularity": 1,
+    "odds": 1.9
+   },
+   {
+    "finish": 2,
+    "horse_no": 12,
+    "horse_name": "ウィルソンテソーロ",
+    "my_rank": 7,
+    "my_mark": "",
+    "popularity": 4,
+    "odds": 8.9
+   },
+   {
+    "finish": 3,
+    "horse_no": 4,
+    "horse_name": "パイロマンサー",
+    "my_rank": 11,
+    "my_mark": "",
+    "popularity": 7,
+    "odds": 23.8
+   }
+  ],
+  "marks_in_top3": 1,
+  "marks_total": 5,
+  "pop5_in_top3": 2,
+  "payouts": {
+   "3連単": [
+    {
+     "combo": "11-12-4",
+     "amount": 12240
+    }
+   ],
+   "3連複": [
+    {
+     "combo": "4-11-12",
+     "amount": 4820
+    }
+   ],
+   "単勝": [
+    {
+     "combo": "11",
+     "amount": 190
+    }
+   ],
+   "馬連": [
+    {
+     "combo": "11-12",
+     "amount": 750
+    }
+   ]
+  }
  }
 }
