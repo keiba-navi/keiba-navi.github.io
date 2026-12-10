@@ -186,25 +186,45 @@ async function showRace(raceId) {
   }
   showReasons(d.predictions[0]);
 
-  // 消し候補（スコア下位5頭）。検証では複勝率9%ゾーン＝ヒモ削りの優先順。
-  // ただし勝ち馬がここから出るのは約7レースに1回あるので「絶対」ではない。
+  // 下位5頭（旧「消し候補」）。2026-12-10 重賞498Rで再検証: 3着内13%で同じ順位の馬と差なし、
+  // 約6レースに1回は勝ち馬が出る → 「消し」と呼ばない。抽出は predict.py と同じ
+  // （下位8頭からキャリア5戦以上の5頭）。0戦馬は評価不能として別に出す（台帳L12・L15）。
   if (d.predictions.length >= 11) {
-    const bc2 = card("消し候補（スコア下位5頭・複勝率9%ゾーン）", null);
-    bc2.appendChild(el("p", "cond",
-      "ヒモから削る優先順の参考。約7レースに1回は勝ち馬がここから出るので過信は禁物"));
-    const ul2 = el("ul", "plans");
-    d.predictions.slice(-5).forEach((p) => {
-      const worst = (p.reasons || []).filter((r) => r.contrib < 0)
-        .sort((a, b) => a.contrib - b.contrib).slice(0, 2)
-        .map((r) => `${r.label}(${r.contrib.toFixed(2)})`).join("・");
+    const low = d.predictions.slice(-8).filter((p) => (p.career_n || 0) >= 5).slice(0, 5);
+    if (low.length) {
+      const bc2 = card("下位5頭（スコア下位・キャリア5戦以上）", null);
+      bc2.appendChild(el("p", "cond",
+        "重賞498Rの検証で3着内13%。同じ順位の馬と差は無く、約6レースに1回は勝ち馬が出る。消しの根拠にはしない"));
+      const ul2 = el("ul", "plans");
+      low.forEach((p) => {
+        const worst = (p.reasons || []).filter((r) => r.contrib < 0)
+          .sort((a, b) => a.contrib - b.contrib).slice(0, 2)
+          .map((r) => `${r.label}(${r.contrib.toFixed(2)})`).join("・");
+        const li = el("li");
+        li.innerHTML = `<span class="btype">下</span>
+          <span class="blabel">${p.horse_no ?? "-"} ${esc(p.horse_name)}</span>
+          <span class="cond">${esc(worst || "強みが無い")}</span>`;
+        ul2.appendChild(li);
+      });
+      bc2.appendChild(ul2);
+      body.appendChild(bc2);
+    }
+  }
+  const zero = d.predictions.filter((p) => (p.career_n || 0) === 0);
+  if (zero.length) {
+    const bc3 = card("評価不能（過去データなし・0戦）", null);
+    bc3.appendChild(el("p", "cond",
+      "外国馬・未収集などで履歴が無く、モデルは判断できない。表の順位は便宜上で、低評価という意味ではない"));
+    const ul3 = el("ul", "plans");
+    zero.forEach((p) => {
       const li = el("li");
-      li.innerHTML = `<span class="btype">消</span>
+      li.innerHTML = `<span class="btype">？</span>
         <span class="blabel">${p.horse_no ?? "-"} ${esc(p.horse_name)}</span>
-        <span class="cond">${esc(worst || "強みが無い")}</span>`;
-      ul2.appendChild(li);
+        <span class="cond">${p.popularity ? p.popularity + "番人気" : ""}</span>`;
+      ul3.appendChild(li);
     });
-    bc2.appendChild(ul2);
-    body.appendChild(bc2);
+    bc3.appendChild(ul3);
+    body.appendChild(bc3);
   }
 
   // 買い目
