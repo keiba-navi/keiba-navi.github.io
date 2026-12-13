@@ -14,8 +14,8 @@
   "date": "2026-12-13",
   "course": "阪神",
   "race_no": 11,
-  "head_count": 24,
-  "draw_pending": true
+  "head_count": 18,
+  "draw_pending": false
  },
  "course_profile": {
   "course": "阪神",
@@ -557,16 +557,16 @@
  },
  "pace": {
   "label": "ハイペース",
-  "pressure": 0.833,
-  "nige": 7,
+  "pressure": 0.889,
+  "nige": 5,
   "senko": 6,
-  "known": 24,
+  "known": 18,
   "unknown": 0,
   "favored_styles": [
    "差し",
    "追込"
   ],
-  "comment": "逃げ・先行が多く前が競り合う形。差し・追込に向く。（逃げ7・先行6頭）"
+  "comment": "逃げ・先行が多く前が競り合う形。差し・追込に向く。（逃げ5・先行6頭）"
  },
  "sex_age": {
   "runners": 1595,
@@ -733,22 +733,9 @@
  },
  "sleepers": [
   {
-   "horse_no": 7,
-   "horse_name": "セーニョレガーレ",
-   "rank": 10,
-   "fit": 0.388,
-   "good": [
-    "距離帯 マイル(1401-1800)",
-    "1600m",
-    "芝",
-    "右回り"
-   ],
-   "reason": "得意条件が5個そろう（距離帯 マイル(1401-1800)・1600m・芝）"
-  },
-  {
-   "horse_no": 1,
+   "horse_no": 8,
    "horse_name": "イモージェン",
-   "rank": 5,
+   "rank": 4,
    "fit": 0.369,
    "good": [
     "芝",
@@ -768,14 +755,27 @@
    "reason": "得意条件が2個そろう（芝・右回り）"
   },
   {
-   "horse_no": 20,
+   "horse_no": 7,
    "horse_name": "ルークウォーム",
-   "rank": 18,
+   "rank": 14,
    "fit": 0.369,
    "good": [
     "芝"
    ],
    "reason": "得意条件が1個そろう（芝）"
+  },
+  {
+   "horse_no": 3,
+   "horse_name": "ローズサルーテ",
+   "rank": 7,
+   "fit": 0.331,
+   "good": [
+    "距離帯 マイル(1401-1800)",
+    "1600m",
+    "芝",
+    "右回り"
+   ],
+   "reason": "得意条件が4個そろう（距離帯 マイル(1401-1800)・1600m・芝）"
   }
  ],
  "bets": {
@@ -783,502 +783,257 @@
    {
     "type": "馬連",
     "targets": [
-     14,
-     22,
-     12,
-     4,
-     1
+     6,
+     16,
+     17,
+     8,
+     14
     ],
-    "label": "14 → 22・12・4・1",
-    "reason": "◎プリンキピッサから4点流し（荒れ度57%）"
+    "label": "6 → 16・17・8・14",
+    "reason": "◎レイクイーンから4点流し（荒れ度57%）"
    },
    {
     "type": "3連複",
     "targets": [
-     14,
-     22,
-     12,
-     4,
-     1
+     6,
+     16,
+     17,
+     8,
+     14
     ],
-    "label": "14 - 22・12・4・1 - 22・12・4・1",
+    "label": "6 - 16・17・8・14 - 16・17・8・14",
     "reason": "◎軸1頭、相手4頭のBOX（6点）"
    }
   ],
   "axis": {
-   "horse_no": 14,
-   "horse_name": "プリンキピッサ",
-   "win_prob": 0.1027
+   "horse_no": 6,
+   "horse_name": "レイクイーン",
+   "win_prob": 0.1128
   },
-  "has_odds": false,
+  "has_odds": true,
   "places": 3,
   "ev_plans": false,
-  "note": "オッズ未取得のため期待値は出していません。スコア順の組み立てのみ。",
+  "note": "期待値ベースの単勝・複勝は、検証で回収率41〜55%だったため提案しません。スコア順の組み立てのみ。",
   "rows": [
    {
-    "horse_no": 14,
-    "horse_name": "プリンキピッサ",
-    "score": 100.0,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.1027,
-    "top3_prob": 0.289,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
-   },
-   {
-    "horse_no": 22,
+    "horse_no": 6,
     "horse_name": "レイクイーン",
-    "score": 84.7,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0701,
-    "top3_prob": 0.2052,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
+    "score": 100.0,
+    "odds": 50.8,
+    "popularity": 11,
+    "win_prob": 0.1128,
+    "top3_prob": 0.3194,
+    "market_prob": 0.0157,
+    "ev": 5.733,
+    "edge_ratio": 7.166
    },
    {
-    "horse_no": 12,
+    "horse_no": 16,
     "horse_name": "ビップヴィーナス",
-    "score": 81.0,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0639,
-    "top3_prob": 0.1884,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
+    "score": 93.6,
+    "odds": 49.3,
+    "popularity": 10,
+    "win_prob": 0.0962,
+    "top3_prob": 0.2781,
+    "market_prob": 0.0162,
+    "ev": 4.741,
+    "edge_ratio": 5.926
    },
    {
-    "horse_no": 4,
+    "horse_no": 17,
     "horse_name": "シティオブドリーム",
-    "score": 75.2,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0552,
-    "top3_prob": 0.1646,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
+    "score": 85.8,
+    "odds": 11.6,
+    "popularity": 4,
+    "win_prob": 0.0791,
+    "top3_prob": 0.2337,
+    "market_prob": 0.069,
+    "ev": 0.918,
+    "edge_ratio": 1.147
    },
    {
-    "horse_no": 1,
+    "horse_no": 8,
     "horse_name": "イモージェン",
-    "score": 72.7,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0519,
-    "top3_prob": 0.1553,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
+    "score": 83.5,
+    "odds": 66.5,
+    "popularity": 13,
+    "win_prob": 0.0747,
+    "top3_prob": 0.2218,
+    "market_prob": 0.012,
+    "ev": 4.968,
+    "edge_ratio": 6.21
    },
    {
-    "horse_no": 2,
+    "horse_no": 14,
     "horse_name": "コスモハナミズキ",
-    "score": 67.8,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0459,
-    "top3_prob": 0.1383,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
+    "score": 77.0,
+    "odds": 100.2,
+    "popularity": 14,
+    "win_prob": 0.0635,
+    "top3_prob": 0.1911,
+    "market_prob": 0.008,
+    "ev": 6.363,
+    "edge_ratio": 7.953
    },
    {
-    "horse_no": 15,
+    "horse_no": 9,
     "horse_name": "プルヴィナル",
-    "score": 66.8,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0448,
-    "top3_prob": 0.135,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
+    "score": 76.6,
+    "odds": 3.3,
+    "popularity": 2,
+    "win_prob": 0.0629,
+    "top3_prob": 0.1893,
+    "market_prob": 0.2424,
+    "ev": 0.207,
+    "edge_ratio": 0.259
+   },
+   {
+    "horse_no": 3,
+    "horse_name": "ローズサルーテ",
+    "score": 74.6,
+    "odds": 14.9,
+    "popularity": 6,
+    "win_prob": 0.0598,
+    "top3_prob": 0.1807,
+    "market_prob": 0.0537,
+    "ev": 0.891,
+    "edge_ratio": 1.114
    },
    {
     "horse_no": 13,
     "horse_name": "フェリチタ",
-    "score": 65.2,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.043,
-    "top3_prob": 0.13,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
+    "score": 74.5,
+    "odds": 19.9,
+    "popularity": 8,
+    "win_prob": 0.0597,
+    "top3_prob": 0.1803,
+    "market_prob": 0.0402,
+    "ev": 1.187,
+    "edge_ratio": 1.484
    },
    {
-    "horse_no": 23,
-    "horse_name": "ローズサルーテ",
-    "score": 64.1,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0419,
-    "top3_prob": 0.1266,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
-   },
-   {
-    "horse_no": 7,
-    "horse_name": "セーニョレガーレ",
-    "score": 62.6,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0403,
-    "top3_prob": 0.1222,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
+    "horse_no": 12,
+    "horse_name": "リサナウト",
+    "score": 70.6,
+    "odds": 12.3,
+    "popularity": 5,
+    "win_prob": 0.0541,
+    "top3_prob": 0.1646,
+    "market_prob": 0.065,
+    "ev": 0.666,
+    "edge_ratio": 0.832
    },
    {
     "horse_no": 5,
     "horse_name": "シルバーウィル",
-    "score": 62.4,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0401,
-    "top3_prob": 0.1216,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
+    "score": 70.2,
+    "odds": 19.2,
+    "popularity": 7,
+    "win_prob": 0.0536,
+    "top3_prob": 0.1631,
+    "market_prob": 0.0417,
+    "ev": 1.029,
+    "edge_ratio": 1.286
    },
    {
-    "horse_no": 10,
-    "horse_name": "ティアラード",
-    "score": 62.1,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0398,
-    "top3_prob": 0.1207,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
+    "horse_no": 15,
+    "horse_name": "ラムラベイ",
+    "score": 67.8,
+    "odds": 45.0,
+    "popularity": 9,
+    "win_prob": 0.0505,
+    "top3_prob": 0.1541,
+    "market_prob": 0.0178,
+    "ev": 2.27,
+    "edge_ratio": 2.838
+   },
+   {
+    "horse_no": 1,
+    "horse_name": "ジーティーマイカ",
+    "score": 66.4,
+    "odds": 2.8,
+    "popularity": 1,
+    "win_prob": 0.0487,
+    "top3_prob": 0.1491,
+    "market_prob": 0.2857,
+    "ev": 0.136,
+    "edge_ratio": 0.171
+   },
+   {
+    "horse_no": 2,
+    "horse_name": "ラプチュラス",
+    "score": 56.6,
+    "odds": 118.3,
+    "popularity": 16,
+    "win_prob": 0.0381,
+    "top3_prob": 0.1181,
+    "market_prob": 0.0068,
+    "ev": 4.511,
+    "edge_ratio": 5.639
+   },
+   {
+    "horse_no": 7,
+    "horse_name": "ルークウォーム",
+    "score": 56.3,
+    "odds": 7.4,
+    "popularity": 3,
+    "win_prob": 0.0378,
+    "top3_prob": 0.1172,
+    "market_prob": 0.1081,
+    "ev": 0.28,
+    "edge_ratio": 0.35
+   },
+   {
+    "horse_no": 4,
+    "horse_name": "タンタフェリチア",
+    "score": 54.3,
+    "odds": 107.2,
+    "popularity": 15,
+    "win_prob": 0.036,
+    "top3_prob": 0.1117,
+    "market_prob": 0.0075,
+    "ev": 3.859,
+    "edge_ratio": 4.824
    },
    {
     "horse_no": 18,
-    "horse_name": "リサナウト",
-    "score": 62.1,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0398,
-    "top3_prob": 0.1207,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
-   },
-   {
-    "horse_no": 17,
-    "horse_name": "ラムラベイ",
-    "score": 59.8,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0376,
-    "top3_prob": 0.1143,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
-   },
-   {
-    "horse_no": 6,
-    "horse_name": "ジーティーマイカ",
-    "score": 58.7,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0366,
-    "top3_prob": 0.1113,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
-   },
-   {
-    "horse_no": 19,
-    "horse_name": "ルミナレーヌ",
-    "score": 58.4,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0363,
-    "top3_prob": 0.1105,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
-   },
-   {
-    "horse_no": 21,
-    "horse_name": "ルージュセレーノ",
-    "score": 52.5,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0313,
-    "top3_prob": 0.0959,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
-   },
-   {
-    "horse_no": 20,
-    "horse_name": "ルークウォーム",
-    "score": 50.5,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0298,
-    "top3_prob": 0.0913,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
-   },
-   {
-    "horse_no": 16,
-    "horse_name": "ラプチュラス",
-    "score": 50.3,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0296,
-    "top3_prob": 0.0909,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
-   },
-   {
-    "horse_no": 9,
-    "horse_name": "タンタフェリチア",
-    "score": 48.6,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0284,
-    "top3_prob": 0.0872,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
+    "horse_name": "ワンダフルワールド",
+    "score": 47.8,
+    "odds": 57.4,
+    "popularity": 12,
+    "win_prob": 0.0306,
+    "top3_prob": 0.0955,
+    "market_prob": 0.0139,
+    "ev": 1.757,
+    "edge_ratio": 2.196
    },
    {
     "horse_no": 11,
-    "horse_name": "テンタシオン",
-    "score": 47.5,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0276,
-    "top3_prob": 0.0849,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
-   },
-   {
-    "horse_no": 24,
-    "horse_name": "ワンダフルワールド",
-    "score": 44.1,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0254,
-    "top3_prob": 0.0782,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
-   },
-   {
-    "horse_no": 3,
     "horse_name": "サルーミアモール",
-    "score": 34.8,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0201,
-    "top3_prob": 0.0623,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
+    "score": 35.1,
+    "odds": 145.7,
+    "popularity": 17,
+    "win_prob": 0.0223,
+    "top3_prob": 0.0702,
+    "market_prob": 0.0055,
+    "ev": 3.246,
+    "edge_ratio": 4.057
    },
    {
-    "horse_no": 8,
+    "horse_no": 10,
     "horse_name": "タプティ",
     "score": 30.0,
-    "odds": null,
-    "popularity": null,
-    "win_prob": 0.0178,
-    "top3_prob": 0.0554,
-    "market_prob": null,
-    "ev": null,
-    "edge_ratio": null
+    "odds": 230.8,
+    "popularity": 18,
+    "win_prob": 0.0196,
+    "top3_prob": 0.0619,
+    "market_prob": 0.0035,
+    "ev": 4.526,
+    "edge_ratio": 5.658
    }
   ]
  },
  "predictions": [
-  {
-   "horse_id": "2024106888",
-   "horse_name": "プリンキピッサ",
-   "fit": 0.257,
-   "fit_good": [
-    "芝",
-    "右回り"
-   ],
-   "fit_bad": [],
-   "horse_no": 14,
-   "frame": 5,
-   "jockey": "田口",
-   "odds": null,
-   "popularity": null,
-   "main_style": "追込",
-   "career_n": 4,
-   "raw": 9.1896,
-   "reasons": [
-    {
-     "label": "総合力",
-     "edge": 1.664,
-     "n": 4,
-     "contrib": 4.991,
-     "note": "",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "近況(4走)",
-     "edge": 0.908,
-     "n": 4,
-     "contrib": 1.224,
-     "note": "直近ほど重い加重平均"
-    },
-    {
-     "label": "右回り",
-     "edge": 0.293,
-     "n": 3,
-     "contrib": 0.799,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "中5〜10週(36日)",
-     "edge": 1.07,
-     "n": 2,
-     "contrib": 0.642,
-     "note": "同じ間隔での過去成績",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "ハイペース実績",
-     "edge": 0.624,
-     "n": 1,
-     "contrib": 0.561,
-     "note": "予測ペースでの過去成績",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "阪神",
-     "edge": 0.13,
-     "n": 1,
-     "contrib": 0.507,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "展開:ハイペース × 追込",
-     "edge": 0.5,
-     "n": 24,
-     "contrib": 0.4,
-     "note": "展開が向く"
-    },
-    {
-     "label": "厩舎:高野友和",
-     "edge": 0.549,
-     "n": 369,
-     "contrib": 0.33,
-     "note": "調教師の重賞級での成績",
-     "top3_rate": 0.336
-    },
-    {
-     "label": "脚質:追込",
-     "edge": -0.357,
-     "n": 1037,
-     "contrib": -0.104,
-     "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.134
-    },
-    {
-     "label": "牝馬",
-     "edge": -0.177,
-     "n": 583,
-     "contrib": -0.089,
-     "note": "この条件での性別の傾向",
-     "top3_rate": 0.172
-    },
-    {
-     "label": "2歳",
-     "edge": -0.134,
-     "n": 169,
-     "contrib": -0.067,
-     "note": "この条件での年齢の傾向",
-     "top3_rate": 0.178
-    },
-    {
-     "label": "枠5の有利不利",
-     "edge": -0.022,
-     "n": 374,
-     "contrib": -0.006,
-     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.206
-    },
-    {
-     "label": "距離帯 マイル(1401-1800)",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "1600m",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "芝",
-     "edge": 0.347,
-     "n": 4,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "馬場-",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "G1実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "田口騎乗",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "阪神ＪＦ実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    }
-   ],
-   "score": 100.0,
-   "mark": "◎",
-   "rank": 1,
-   "actual": null,
-   "thin": {
-    "flag": true,
-    "career_n": 4,
-    "thin_share": 0.27
-   }
-  },
   {
    "horse_id": "2024105648",
    "horse_name": "レイクイーン",
@@ -1291,14 +1046,14 @@
     "阪神"
    ],
    "fit_bad": [],
-   "horse_no": 22,
-   "frame": 8,
-   "jockey": "坂井",
-   "odds": null,
-   "popularity": null,
+   "horse_no": 6,
+   "frame": 3,
+   "jockey": "藤懸",
+   "odds": 50.8,
+   "popularity": 11,
    "main_style": "差し",
    "career_n": 3,
-   "raw": 7.6787,
+   "raw": 7.732,
    "reasons": [
     {
      "label": "総合力",
@@ -1334,7 +1089,7 @@
     {
      "label": "展開:ハイペース × 差し",
      "edge": 0.5,
-     "n": 24,
+     "n": 18,
      "contrib": 0.4,
      "note": "展開が向く"
     },
@@ -1371,20 +1126,20 @@
      "top3_rate": 0.178
     },
     {
-     "label": "枠8の有利不利",
-     "edge": -0.245,
-     "n": 478,
-     "contrib": -0.062,
-     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.157
-    },
-    {
      "label": "脚質:差し",
      "edge": 0.117,
      "n": 1204,
      "contrib": 0.034,
      "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
      "top3_rate": 0.236
+    },
+    {
+     "label": "枠3の有利不利",
+     "edge": -0.036,
+     "n": 350,
+     "contrib": -0.009,
+     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
+     "top3_rate": 0.203
     },
     {
      "label": "距離帯 マイル(1401-1800)",
@@ -1425,7 +1180,7 @@
      "note": "データなし"
     },
     {
-     "label": "坂井騎乗",
+     "label": "藤懸騎乗",
      "edge": null,
      "n": 0,
      "contrib": 0.0,
@@ -1446,9 +1201,9 @@
      "note": "データなし"
     }
    ],
-   "score": 84.7,
-   "mark": "○",
-   "rank": 2,
+   "score": 100.0,
+   "mark": "◎",
+   "rank": 1,
    "actual": null,
    "thin": {
     "flag": true,
@@ -1466,14 +1221,14 @@
     "右回り"
    ],
    "fit_bad": [],
-   "horse_no": 12,
-   "frame": 4,
+   "horse_no": 16,
+   "frame": 8,
    "jockey": "西村淳",
-   "odds": null,
-   "popularity": null,
+   "odds": 49.3,
+   "popularity": 10,
    "main_style": "差し",
    "career_n": 3,
-   "raw": 7.3117,
+   "raw": 7.2356,
    "reasons": [
     {
      "label": "総合力",
@@ -1509,7 +1264,7 @@
     {
      "label": "展開:ハイペース × 差し",
      "edge": 0.5,
-     "n": 24,
+     "n": 18,
      "contrib": 0.4,
      "note": "展開が向く"
     },
@@ -1538,20 +1293,20 @@
      "top3_rate": 0.178
     },
     {
+     "label": "枠8の有利不利",
+     "edge": -0.245,
+     "n": 478,
+     "contrib": -0.062,
+     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
+     "top3_rate": 0.157
+    },
+    {
      "label": "脚質:差し",
      "edge": 0.117,
      "n": 1204,
      "contrib": 0.034,
      "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
      "top3_rate": 0.236
-    },
-    {
-     "label": "枠4の有利不利",
-     "edge": 0.054,
-     "n": 359,
-     "contrib": 0.014,
-     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.223
     },
     {
      "label": "距離帯 マイル(1401-1800)",
@@ -1619,9 +1374,9 @@
      "note": "データなし"
     }
    ],
-   "score": 81.0,
-   "mark": "▲",
-   "rank": 3,
+   "score": 93.6,
+   "mark": "○",
+   "rank": 2,
    "actual": null,
    "thin": {
     "flag": true,
@@ -1641,14 +1396,14 @@
     "阪神"
    ],
    "fit_bad": [],
-   "horse_no": 4,
-   "frame": 2,
+   "horse_no": 17,
+   "frame": 8,
    "jockey": "横山典",
-   "odds": null,
-   "popularity": null,
+   "odds": 11.6,
+   "popularity": 4,
    "main_style": "逃げ",
    "career_n": 3,
-   "raw": 6.7358,
+   "raw": 6.6202,
    "reasons": [
     {
      "label": "総合力",
@@ -1684,7 +1439,7 @@
     {
      "label": "展開:ハイペース × 逃げ",
      "edge": -0.5,
-     "n": 24,
+     "n": 18,
      "contrib": -0.4,
      "note": "展開が向かない"
     },
@@ -1721,12 +1476,12 @@
      "top3_rate": 0.178
     },
     {
-     "label": "枠2の有利不利",
-     "edge": 0.209,
-     "n": 326,
-     "contrib": 0.053,
+     "label": "枠8の有利不利",
+     "edge": -0.245,
+     "n": 478,
+     "contrib": -0.062,
      "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.258
+     "top3_rate": 0.157
     },
     {
      "label": "厩舎:昆貢",
@@ -1796,14 +1551,14 @@
      "note": "データなし"
     }
    ],
-   "score": 75.2,
-   "mark": "△",
-   "rank": 4,
+   "score": 85.8,
+   "mark": "▲",
+   "rank": 3,
    "actual": null,
    "thin": {
     "flag": true,
     "career_n": 3,
-    "thin_share": 0.97
+    "thin_share": 0.98
    }
   },
   {
@@ -1815,14 +1570,14 @@
     "右回り"
    ],
    "fit_bad": [],
-   "horse_no": 1,
-   "frame": 1,
+   "horse_no": 8,
+   "frame": 4,
    "jockey": "北村友",
-   "odds": null,
-   "popularity": null,
+   "odds": 66.5,
+   "popularity": 13,
    "main_style": "差し",
    "career_n": 2,
-   "raw": 6.4882,
+   "raw": 6.4456,
    "reasons": [
     {
      "label": "総合力",
@@ -1858,7 +1613,7 @@
     {
      "label": "展開:ハイペース × 差し",
      "edge": 0.5,
-     "n": 24,
+     "n": 18,
      "contrib": 0.4,
      "note": "展開が向く"
     },
@@ -1895,14 +1650,6 @@
      "top3_rate": 0.178
     },
     {
-     "label": "枠1の有利不利",
-     "edge": 0.222,
-     "n": 307,
-     "contrib": 0.056,
-     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.261
-    },
-    {
      "label": "母父:Lomitas × 芝",
      "edge": 0.125,
      "n": 3,
@@ -1925,6 +1672,14 @@
      "contrib": 0.034,
      "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
      "top3_rate": 0.236
+    },
+    {
+     "label": "枠4の有利不利",
+     "edge": 0.054,
+     "n": 359,
+     "contrib": 0.014,
+     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
+     "top3_rate": 0.223
     },
     {
      "label": "産駒:サリオスの強さ",
@@ -2014,14 +1769,14 @@
      "note": "データなし"
     }
    ],
-   "score": 72.7,
-   "mark": "☆",
-   "rank": 5,
+   "score": 83.5,
+   "mark": "△",
+   "rank": 4,
    "actual": null,
    "thin": {
     "flag": true,
     "career_n": 2,
-    "thin_share": 0.91
+    "thin_share": 0.92
    }
   },
   {
@@ -2034,14 +1789,14 @@
     "右回り"
    ],
    "fit_bad": [],
-   "horse_no": 2,
-   "frame": 1,
+   "horse_no": 14,
+   "frame": 7,
    "jockey": "佐々木",
-   "odds": null,
-   "popularity": null,
+   "odds": 100.2,
+   "popularity": 14,
    "main_style": "逃げ",
    "career_n": 4,
-   "raw": 6.0012,
+   "raw": 5.9348,
    "reasons": [
     {
      "label": "総合力",
@@ -2069,7 +1824,7 @@
     {
      "label": "展開:ハイペース × 逃げ",
      "edge": -0.5,
-     "n": 24,
+     "n": 18,
      "contrib": -0.4,
      "note": "展開が向かない"
     },
@@ -2106,14 +1861,6 @@
      "top3_rate": 0.178
     },
     {
-     "label": "枠1の有利不利",
-     "edge": 0.222,
-     "n": 307,
-     "contrib": 0.056,
-     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.261
-    },
-    {
      "label": "産駒:ウインブライト × マイル(1401-1800)",
      "edge": -0.11,
      "n": 46,
@@ -2136,6 +1883,14 @@
      "contrib": -0.014,
      "note": "産駒全体の成績。自身4戦なので血統の重み×0.60",
      "top3_rate": 0.36
+    },
+    {
+     "label": "枠7の有利不利",
+     "edge": -0.039,
+     "n": 465,
+     "contrib": -0.01,
+     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
+     "top3_rate": 0.202
     },
     {
      "label": "産駒:ウインブライト × 芝",
@@ -2235,14 +1990,14 @@
      "note": "データなし"
     }
    ],
-   "score": 67.8,
-   "mark": "",
-   "rank": 6,
+   "score": 77.0,
+   "mark": "☆",
+   "rank": 5,
    "actual": null,
    "thin": {
     "flag": true,
     "career_n": 4,
-    "thin_share": 0.11
+    "thin_share": 0.12
    }
   },
   {
@@ -2257,11 +2012,11 @@
     "ルメール騎乗"
    ],
    "fit_bad": [],
-   "horse_no": 15,
+   "horse_no": 9,
    "frame": 5,
    "jockey": "ルメール",
-   "odds": null,
-   "popularity": null,
+   "odds": 3.3,
+   "popularity": 2,
    "main_style": "先行",
    "career_n": 2,
    "raw": 5.903,
@@ -2300,7 +2055,7 @@
     {
      "label": "展開:ハイペース × 先行",
      "edge": -0.5,
-     "n": 24,
+     "n": 18,
      "contrib": -0.4,
      "note": "展開が向かない"
     },
@@ -2412,14 +2167,189 @@
      "note": "データなし"
     }
    ],
-   "score": 66.8,
+   "score": 76.6,
+   "mark": "",
+   "rank": 6,
+   "actual": null,
+   "thin": {
+    "flag": true,
+    "career_n": 2,
+    "thin_share": 0.98
+   }
+  },
+  {
+   "horse_id": "2024104587",
+   "horse_name": "ローズサルーテ",
+   "fit": 0.331,
+   "fit_good": [
+    "距離帯 マイル(1401-1800)",
+    "1600m",
+    "芝",
+    "右回り"
+   ],
+   "fit_bad": [],
+   "horse_no": 3,
+   "frame": 2,
+   "jockey": "小林美",
+   "odds": 14.9,
+   "popularity": 6,
+   "main_style": "差し",
+   "career_n": 2,
+   "raw": 5.7508,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 1.07,
+     "n": 2,
+     "contrib": 3.209,
+     "note": "",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "近況(2走)",
+     "edge": 0.955,
+     "n": 2,
+     "contrib": 1.365,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "右回り",
+     "edge": 0.215,
+     "n": 1,
+     "contrib": 0.588,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "ハイペース実績",
+     "edge": 0.624,
+     "n": 1,
+     "contrib": 0.561,
+     "note": "予測ペースでの過去成績",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "展開:ハイペース × 差し",
+     "edge": 0.5,
+     "n": 18,
+     "contrib": 0.4,
+     "note": "展開が向く"
+    },
+    {
+     "label": "厩舎:松永康利",
+     "edge": -0.506,
+     "n": 165,
+     "contrib": -0.303,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.085
+    },
+    {
+     "label": "牝馬",
+     "edge": -0.177,
+     "n": 583,
+     "contrib": -0.089,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.172
+    },
+    {
+     "label": "2歳",
+     "edge": -0.134,
+     "n": 169,
+     "contrib": -0.067,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.178
+    },
+    {
+     "label": "枠2の有利不利",
+     "edge": 0.209,
+     "n": 326,
+     "contrib": 0.053,
+     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
+     "top3_rate": 0.258
+    },
+    {
+     "label": "脚質:差し",
+     "edge": 0.117,
+     "n": 1204,
+     "contrib": 0.034,
+     "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
+     "top3_rate": 0.236
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.369,
+     "n": 2,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "1600m",
+     "edge": 0.369,
+     "n": 2,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "芝",
+     "edge": 0.369,
+     "n": 2,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "阪神",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "G1実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "小林美騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "阪神ＪＦ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "中5〜10週(50日)",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    }
+   ],
+   "score": 74.6,
    "mark": "",
    "rank": 7,
    "actual": null,
    "thin": {
     "flag": true,
     "career_n": 2,
-    "thin_share": 0.98
+    "thin_share": 0.92
    }
   },
   {
@@ -2432,13 +2362,13 @@
    ],
    "fit_bad": [],
    "horse_no": 13,
-   "frame": 5,
+   "frame": 7,
    "jockey": "キング",
-   "odds": null,
-   "popularity": null,
+   "odds": 19.9,
+   "popularity": 8,
    "main_style": "逃げ",
    "career_n": 2,
-   "raw": 5.7492,
+   "raw": 5.7449,
    "reasons": [
     {
      "label": "総合力",
@@ -2474,7 +2404,7 @@
     {
      "label": "展開:ハイペース × 逃げ",
      "edge": -0.5,
-     "n": 24,
+     "n": 18,
      "contrib": -0.4,
      "note": "展開が向かない"
     },
@@ -2543,12 +2473,12 @@
      "top3_rate": 0.425
     },
     {
-     "label": "枠5の有利不利",
-     "edge": -0.022,
-     "n": 374,
-     "contrib": -0.006,
+     "label": "枠7の有利不利",
+     "edge": -0.039,
+     "n": 465,
+     "contrib": -0.01,
      "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.206
+     "top3_rate": 0.202
     },
     {
      "label": "産駒:タワーオブロンドンの強さ",
@@ -2631,7 +2561,7 @@
      "note": "データなし"
     }
    ],
-   "score": 65.2,
+   "score": 74.5,
    "mark": "",
    "rank": 8,
    "actual": null,
@@ -2639,705 +2569,6 @@
     "flag": true,
     "career_n": 2,
     "thin_share": 0.96
-   }
-  },
-  {
-   "horse_id": "2024104587",
-   "horse_name": "ローズサルーテ",
-   "fit": 0.331,
-   "fit_good": [
-    "距離帯 マイル(1401-1800)",
-    "1600m",
-    "芝",
-    "右回り"
-   ],
-   "fit_bad": [],
-   "horse_no": 23,
-   "frame": 8,
-   "jockey": "小林美",
-   "odds": null,
-   "popularity": null,
-   "main_style": "差し",
-   "career_n": 2,
-   "raw": 5.6353,
-   "reasons": [
-    {
-     "label": "総合力",
-     "edge": 1.07,
-     "n": 2,
-     "contrib": 3.209,
-     "note": "",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "近況(2走)",
-     "edge": 0.955,
-     "n": 2,
-     "contrib": 1.365,
-     "note": "直近ほど重い加重平均"
-    },
-    {
-     "label": "右回り",
-     "edge": 0.215,
-     "n": 1,
-     "contrib": 0.588,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "ハイペース実績",
-     "edge": 0.624,
-     "n": 1,
-     "contrib": 0.561,
-     "note": "予測ペースでの過去成績",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "展開:ハイペース × 差し",
-     "edge": 0.5,
-     "n": 24,
-     "contrib": 0.4,
-     "note": "展開が向く"
-    },
-    {
-     "label": "厩舎:松永康利",
-     "edge": -0.506,
-     "n": 165,
-     "contrib": -0.303,
-     "note": "調教師の重賞級での成績",
-     "top3_rate": 0.085
-    },
-    {
-     "label": "牝馬",
-     "edge": -0.177,
-     "n": 583,
-     "contrib": -0.089,
-     "note": "この条件での性別の傾向",
-     "top3_rate": 0.172
-    },
-    {
-     "label": "2歳",
-     "edge": -0.134,
-     "n": 169,
-     "contrib": -0.067,
-     "note": "この条件での年齢の傾向",
-     "top3_rate": 0.178
-    },
-    {
-     "label": "枠8の有利不利",
-     "edge": -0.245,
-     "n": 478,
-     "contrib": -0.062,
-     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.157
-    },
-    {
-     "label": "脚質:差し",
-     "edge": 0.117,
-     "n": 1204,
-     "contrib": 0.034,
-     "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.236
-    },
-    {
-     "label": "距離帯 マイル(1401-1800)",
-     "edge": 0.369,
-     "n": 2,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "1600m",
-     "edge": 0.369,
-     "n": 2,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "芝",
-     "edge": 0.369,
-     "n": 2,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "馬場-",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "阪神",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "G1実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "小林美騎乗",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "阪神ＪＦ実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "中5〜10週(50日)",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    }
-   ],
-   "score": 64.1,
-   "mark": "",
-   "rank": 9,
-   "actual": null,
-   "thin": {
-    "flag": true,
-    "career_n": 2,
-    "thin_share": 0.93
-   }
-  },
-  {
-   "horse_id": "2024105735",
-   "horse_name": "セーニョレガーレ",
-   "fit": 0.388,
-   "fit_good": [
-    "距離帯 マイル(1401-1800)",
-    "1600m",
-    "芝",
-    "右回り",
-    "阪神"
-   ],
-   "fit_bad": [],
-   "horse_no": 7,
-   "frame": 3,
-   "jockey": "川田",
-   "odds": null,
-   "popularity": null,
-   "main_style": "差し",
-   "career_n": 3,
-   "raw": 5.4957,
-   "reasons": [
-    {
-     "label": "総合力",
-     "edge": 0.811,
-     "n": 3,
-     "contrib": 2.432,
-     "note": "",
-     "top3_rate": 0.667
-    },
-    {
-     "label": "右回り",
-     "edge": 0.463,
-     "n": 2,
-     "contrib": 1.263,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "阪神",
-     "edge": 0.27,
-     "n": 1,
-     "contrib": 1.053,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "近況(3走)",
-     "edge": 0.664,
-     "n": 3,
-     "contrib": 0.491,
-     "note": "直近ほど重い加重平均"
-    },
-    {
-     "label": "展開:ハイペース × 差し",
-     "edge": 0.5,
-     "n": 24,
-     "contrib": 0.4,
-     "note": "展開が向く"
-    },
-    {
-     "label": "牝馬",
-     "edge": -0.177,
-     "n": 583,
-     "contrib": -0.089,
-     "note": "この条件での性別の傾向",
-     "top3_rate": 0.172
-    },
-    {
-     "label": "2歳",
-     "edge": -0.134,
-     "n": 169,
-     "contrib": -0.067,
-     "note": "この条件での年齢の傾向",
-     "top3_rate": 0.178
-    },
-    {
-     "label": "脚質:差し",
-     "edge": 0.117,
-     "n": 1204,
-     "contrib": 0.034,
-     "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.236
-    },
-    {
-     "label": "厩舎:河嶋宏樹",
-     "edge": -0.021,
-     "n": 83,
-     "contrib": -0.013,
-     "note": "調教師の重賞級での成績",
-     "top3_rate": 0.205
-    },
-    {
-     "label": "枠3の有利不利",
-     "edge": -0.036,
-     "n": 350,
-     "contrib": -0.009,
-     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.203
-    },
-    {
-     "label": "距離帯 マイル(1401-1800)",
-     "edge": 0.463,
-     "n": 2,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "1600m",
-     "edge": 0.463,
-     "n": 2,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "芝",
-     "edge": 0.28,
-     "n": 3,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 0.667
-    },
-    {
-     "label": "馬場-",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "G1実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "川田騎乗",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "阪神ＪＦ実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "ハイペース実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "連闘・中2週以内(14日)",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    }
-   ],
-   "score": 62.6,
-   "mark": "",
-   "rank": 10,
-   "actual": null,
-   "thin": {
-    "flag": true,
-    "career_n": 3,
-    "thin_share": 0.92
-   }
-  },
-  {
-   "horse_id": "2024106454",
-   "horse_name": "シルバーウィル",
-   "fit": 0.331,
-   "fit_good": [
-    "距離帯 マイル(1401-1800)",
-    "1600m",
-    "芝",
-    "右回り"
-   ],
-   "fit_bad": [],
-   "horse_no": 5,
-   "frame": 2,
-   "jockey": "浜中",
-   "odds": null,
-   "popularity": null,
-   "main_style": "逃げ",
-   "career_n": 2,
-   "raw": 5.4685,
-   "reasons": [
-    {
-     "label": "総合力",
-     "edge": 1.07,
-     "n": 2,
-     "contrib": 3.209,
-     "note": "",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "近況(2走)",
-     "edge": 1.0,
-     "n": 2,
-     "contrib": 1.5,
-     "note": "直近ほど重い加重平均"
-    },
-    {
-     "label": "右回り",
-     "edge": 0.369,
-     "n": 2,
-     "contrib": 1.008,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "展開:ハイペース × 逃げ",
-     "edge": -0.5,
-     "n": 24,
-     "contrib": -0.4,
-     "note": "展開が向かない"
-    },
-    {
-     "label": "脚質:逃げ",
-     "edge": 0.538,
-     "n": 212,
-     "contrib": 0.156,
-     "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.335
-    },
-    {
-     "label": "厩舎:松永幹夫",
-     "edge": 0.164,
-     "n": 391,
-     "contrib": 0.098,
-     "note": "調教師の重賞級での成績",
-     "top3_rate": 0.248
-    },
-    {
-     "label": "牝馬",
-     "edge": -0.177,
-     "n": 583,
-     "contrib": -0.089,
-     "note": "この条件での性別の傾向",
-     "top3_rate": 0.172
-    },
-    {
-     "label": "2歳",
-     "edge": -0.134,
-     "n": 169,
-     "contrib": -0.067,
-     "note": "この条件での年齢の傾向",
-     "top3_rate": 0.178
-    },
-    {
-     "label": "枠2の有利不利",
-     "edge": 0.209,
-     "n": 326,
-     "contrib": 0.053,
-     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.258
-    },
-    {
-     "label": "距離帯 マイル(1401-1800)",
-     "edge": 0.369,
-     "n": 2,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "1600m",
-     "edge": 0.215,
-     "n": 1,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "芝",
-     "edge": 0.369,
-     "n": 2,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "馬場-",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "阪神",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "G1実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "浜中騎乗",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "阪神ＪＦ実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "ハイペース実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "休み明け(3〜6ヶ月)(77日)",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    }
-   ],
-   "score": 62.4,
-   "mark": "",
-   "rank": 11,
-   "actual": null,
-   "thin": {
-    "flag": true,
-    "career_n": 2,
-    "thin_share": 0.95
-   }
-  },
-  {
-   "horse_id": "2024106091",
-   "horse_name": "ティアラード",
-   "fit": 0.28,
-   "fit_good": [
-    "距離帯 マイル(1401-1800)",
-    "1600m",
-    "芝",
-    "右回り"
-   ],
-   "fit_bad": [],
-   "horse_no": 10,
-   "frame": 4,
-   "jockey": "○○",
-   "odds": null,
-   "popularity": null,
-   "main_style": "差し",
-   "career_n": 4,
-   "raw": 5.4443,
-   "reasons": [
-    {
-     "label": "総合力",
-     "edge": 1.137,
-     "n": 4,
-     "contrib": 3.41,
-     "note": "",
-     "top3_rate": 0.75
-    },
-    {
-     "label": "近況(4走)",
-     "edge": 0.914,
-     "n": 4,
-     "contrib": 1.243,
-     "note": "直近ほど重い加重平均"
-    },
-    {
-     "label": "右回り",
-     "edge": 0.18,
-     "n": 3,
-     "contrib": 0.491,
-     "note": "※自身の平均比",
-     "top3_rate": 0.667
-    },
-    {
-     "label": "展開:ハイペース × 差し",
-     "edge": 0.5,
-     "n": 24,
-     "contrib": 0.4,
-     "note": "展開が向く"
-    },
-    {
-     "label": "牝馬",
-     "edge": -0.177,
-     "n": 583,
-     "contrib": -0.089,
-     "note": "この条件での性別の傾向",
-     "top3_rate": 0.172
-    },
-    {
-     "label": "2歳",
-     "edge": -0.134,
-     "n": 169,
-     "contrib": -0.067,
-     "note": "この条件での年齢の傾向",
-     "top3_rate": 0.178
-    },
-    {
-     "label": "脚質:差し",
-     "edge": 0.117,
-     "n": 1204,
-     "contrib": 0.034,
-     "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.236
-    },
-    {
-     "label": "枠4の有利不利",
-     "edge": 0.054,
-     "n": 359,
-     "contrib": 0.014,
-     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.223
-    },
-    {
-     "label": "厩舎:小栗実",
-     "edge": 0.013,
-     "n": 98,
-     "contrib": 0.008,
-     "note": "調教師の重賞級での成績",
-     "top3_rate": 0.214
-    },
-    {
-     "label": "距離帯 マイル(1401-1800)",
-     "edge": 0.296,
-     "n": 4,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 0.75
-    },
-    {
-     "label": "1600m",
-     "edge": 0.349,
-     "n": 2,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "芝",
-     "edge": 0.296,
-     "n": 4,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 0.75
-    },
-    {
-     "label": "馬場-",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "阪神",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "G1実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "○○騎乗",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "阪神ＪＦ実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "ハイペース実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "連闘・中2週以内(14日)",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    }
-   ],
-   "score": 62.1,
-   "mark": "",
-   "rank": 12,
-   "actual": null,
-   "thin": {
-    "flag": true,
-    "career_n": 4,
-    "thin_share": 0.09
    }
   },
   {
@@ -3351,11 +2582,11 @@
     "右回り"
    ],
    "fit_bad": [],
-   "horse_no": 18,
+   "horse_no": 12,
    "frame": 6,
    "jockey": "坂井",
-   "odds": null,
-   "popularity": null,
+   "odds": 12.3,
+   "popularity": 5,
    "main_style": "先行",
    "career_n": 2,
    "raw": 5.437,
@@ -3386,7 +2617,7 @@
     {
      "label": "展開:ハイペース × 先行",
      "edge": -0.5,
-     "n": 24,
+     "n": 18,
      "contrib": -0.4,
      "note": "展開が向かない"
     },
@@ -3505,14 +2736,188 @@
      "note": "データなし"
     }
    ],
-   "score": 62.1,
+   "score": 70.6,
    "mark": "",
-   "rank": 13,
+   "rank": 9,
    "actual": null,
    "thin": {
     "flag": true,
     "career_n": 2,
     "thin_share": 0.97
+   }
+  },
+  {
+   "horse_id": "2024106454",
+   "horse_name": "シルバーウィル",
+   "fit": 0.331,
+   "fit_good": [
+    "距離帯 マイル(1401-1800)",
+    "1600m",
+    "芝",
+    "右回り"
+   ],
+   "fit_bad": [],
+   "horse_no": 5,
+   "frame": 3,
+   "jockey": "浜中",
+   "odds": 19.2,
+   "popularity": 7,
+   "main_style": "逃げ",
+   "career_n": 2,
+   "raw": 5.4062,
+   "reasons": [
+    {
+     "label": "総合力",
+     "edge": 1.07,
+     "n": 2,
+     "contrib": 3.209,
+     "note": "",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "近況(2走)",
+     "edge": 1.0,
+     "n": 2,
+     "contrib": 1.5,
+     "note": "直近ほど重い加重平均"
+    },
+    {
+     "label": "右回り",
+     "edge": 0.369,
+     "n": 2,
+     "contrib": 1.008,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "展開:ハイペース × 逃げ",
+     "edge": -0.5,
+     "n": 18,
+     "contrib": -0.4,
+     "note": "展開が向かない"
+    },
+    {
+     "label": "脚質:逃げ",
+     "edge": 0.538,
+     "n": 212,
+     "contrib": 0.156,
+     "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
+     "top3_rate": 0.335
+    },
+    {
+     "label": "厩舎:松永幹夫",
+     "edge": 0.164,
+     "n": 391,
+     "contrib": 0.098,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.248
+    },
+    {
+     "label": "牝馬",
+     "edge": -0.177,
+     "n": 583,
+     "contrib": -0.089,
+     "note": "この条件での性別の傾向",
+     "top3_rate": 0.172
+    },
+    {
+     "label": "2歳",
+     "edge": -0.134,
+     "n": 169,
+     "contrib": -0.067,
+     "note": "この条件での年齢の傾向",
+     "top3_rate": 0.178
+    },
+    {
+     "label": "枠3の有利不利",
+     "edge": -0.036,
+     "n": 350,
+     "contrib": -0.009,
+     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
+     "top3_rate": 0.203
+    },
+    {
+     "label": "距離帯 マイル(1401-1800)",
+     "edge": 0.369,
+     "n": 2,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "1600m",
+     "edge": 0.215,
+     "n": 1,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "芝",
+     "edge": 0.369,
+     "n": 2,
+     "contrib": 0.0,
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
+    },
+    {
+     "label": "馬場-",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "阪神",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "G1実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "浜中騎乗",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "阪神ＪＦ実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "ハイペース実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "休み明け(3〜6ヶ月)(77日)",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    }
+   ],
+   "score": 70.2,
+   "mark": "",
+   "rank": 10,
+   "actual": null,
+   "thin": {
+    "flag": true,
+    "career_n": 2,
+    "thin_share": 0.96
    }
   },
   {
@@ -3524,14 +2929,14 @@
     "右回り"
    ],
    "fit_bad": [],
-   "horse_no": 17,
-   "frame": 6,
+   "horse_no": 15,
+   "frame": 7,
    "jockey": "松若",
-   "odds": null,
-   "popularity": null,
+   "odds": 45.0,
+   "popularity": 9,
    "main_style": "先行",
    "career_n": 2,
-   "raw": 5.2162,
+   "raw": 5.2227,
    "reasons": [
     {
      "label": "総合力",
@@ -3559,7 +2964,7 @@
     {
      "label": "展開:ハイペース × 先行",
      "edge": -0.5,
-     "n": 24,
+     "n": 18,
      "contrib": -0.4,
      "note": "展開が向かない"
     },
@@ -3604,12 +3009,12 @@
      "top3_rate": 0.241
     },
     {
-     "label": "枠6の有利不利",
-     "edge": -0.065,
-     "n": 387,
-     "contrib": -0.017,
+     "label": "枠7の有利不利",
+     "edge": -0.039,
+     "n": 465,
+     "contrib": -0.01,
      "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.196
+     "top3_rate": 0.202
     },
     {
      "label": "距離帯 マイル(1401-1800)",
@@ -3676,9 +3081,9 @@
      "note": "データなし"
     }
    ],
-   "score": 59.8,
+   "score": 67.8,
    "mark": "",
-   "rank": 14,
+   "rank": 11,
    "actual": null,
    "thin": {
     "flag": true,
@@ -3695,14 +3100,14 @@
     "右回り"
    ],
    "fit_bad": [],
-   "horse_no": 6,
-   "frame": 2,
+   "horse_no": 1,
+   "frame": 1,
    "jockey": "松山",
-   "odds": null,
-   "popularity": null,
+   "odds": 2.8,
+   "popularity": 1,
    "main_style": "先行",
    "career_n": 2,
-   "raw": 5.1078,
+   "raw": 5.1109,
    "reasons": [
     {
      "label": "総合力",
@@ -3730,7 +3135,7 @@
     {
      "label": "展開:ハイペース × 先行",
      "edge": -0.5,
-     "n": 24,
+     "n": 18,
      "contrib": -0.4,
      "note": "展開が向かない"
     },
@@ -3783,12 +3188,12 @@
      "top3_rate": 0.178
     },
     {
-     "label": "枠2の有利不利",
-     "edge": 0.209,
-     "n": 326,
-     "contrib": 0.053,
+     "label": "枠1の有利不利",
+     "edge": 0.222,
+     "n": 307,
+     "contrib": 0.056,
      "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.258
+     "top3_rate": 0.261
     },
     {
      "label": "脚質:先行",
@@ -3892,9 +3297,9 @@
      "note": "データなし"
     }
    ],
-   "score": 58.7,
+   "score": 66.4,
    "mark": "",
-   "rank": 15,
+   "rank": 12,
    "actual": null,
    "thin": {
     "flag": true,
@@ -3903,9 +3308,9 @@
    }
   },
   {
-   "horse_id": "2024106173",
-   "horse_name": "ルミナレーヌ",
-   "fit": 0.32,
+   "horse_id": "2024107039",
+   "horse_name": "ラプチュラス",
+   "fit": 0.331,
    "fit_good": [
     "距離帯 マイル(1401-1800)",
     "1600m",
@@ -3913,243 +3318,46 @@
     "右回り"
    ],
    "fit_bad": [],
-   "horse_no": 19,
-   "frame": 7,
-   "jockey": "○○",
-   "odds": null,
-   "popularity": null,
-   "main_style": "差し",
-   "career_n": 1,
-   "raw": 5.0728,
+   "horse_no": 2,
+   "frame": 1,
+   "jockey": "国分恭",
+   "odds": 118.3,
+   "popularity": 16,
+   "main_style": "先行",
+   "career_n": 2,
+   "raw": 4.346,
    "reasons": [
     {
      "label": "総合力",
-     "edge": 0.624,
-     "n": 1,
-     "contrib": 1.872,
+     "edge": 1.07,
+     "n": 2,
+     "contrib": 3.209,
      "note": "",
      "top3_rate": 1.0
     },
     {
-     "label": "近況(1走)",
-     "edge": 1.0,
-     "n": 1,
-     "contrib": 1.5,
+     "label": "近況(2走)",
+     "edge": 0.846,
+     "n": 2,
+     "contrib": 1.037,
      "note": "直近ほど重い加重平均"
     },
     {
      "label": "右回り",
-     "edge": 0.32,
+     "edge": 0.215,
      "n": 1,
-     "contrib": 0.874,
+     "contrib": 0.588,
      "note": "※自身の平均比",
      "top3_rate": 1.0
     },
     {
-     "label": "ハイペース実績",
-     "edge": 0.624,
-     "n": 1,
-     "contrib": 0.561,
-     "note": "予測ペースでの過去成績",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "展開:ハイペース × 差し",
-     "edge": 0.5,
-     "n": 24,
-     "contrib": 0.4,
-     "note": "展開が向く"
-    },
-    {
-     "label": "牝馬",
-     "edge": -0.177,
-     "n": 583,
-     "contrib": -0.089,
-     "note": "この条件での性別の傾向",
-     "top3_rate": 0.172
-    },
-    {
-     "label": "2歳",
-     "edge": -0.134,
-     "n": 169,
-     "contrib": -0.067,
-     "note": "この条件での年齢の傾向",
-     "top3_rate": 0.178
-    },
-    {
-     "label": "脚質:差し",
-     "edge": 0.117,
-     "n": 1204,
-     "contrib": 0.034,
-     "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.236
-    },
-    {
-     "label": "枠7の有利不利",
-     "edge": -0.039,
-     "n": 465,
-     "contrib": -0.01,
-     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.202
-    },
-    {
-     "label": "厩舎:昆貢",
-     "edge": -0.004,
-     "n": 286,
-     "contrib": -0.003,
-     "note": "調教師の重賞級での成績",
-     "top3_rate": 0.21
-    },
-    {
-     "label": "距離帯 マイル(1401-1800)",
-     "edge": 0.32,
-     "n": 1,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "1600m",
-     "edge": 0.32,
-     "n": 1,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "芝",
-     "edge": 0.32,
-     "n": 1,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "馬場-",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "阪神",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "G1実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "○○騎乗",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "阪神ＪＦ実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "中3〜4週(28日)",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    }
-   ],
-   "score": 58.4,
-   "mark": "",
-   "rank": 16,
-   "actual": null,
-   "thin": {
-    "flag": true,
-    "career_n": 1,
-    "thin_share": 0.92
-   }
-  },
-  {
-   "horse_id": "2024106552",
-   "horse_name": "ルージュセレーノ",
-   "fit": 0.32,
-   "fit_good": [
-    "芝",
-    "右回り"
-   ],
-   "fit_bad": [],
-   "horse_no": 21,
-   "frame": 7,
-   "jockey": "○○",
-   "odds": null,
-   "popularity": null,
-   "main_style": "逃げ",
-   "career_n": 1,
-   "raw": 4.4961,
-   "reasons": [
-    {
-     "label": "総合力",
-     "edge": 0.624,
-     "n": 1,
-     "contrib": 1.872,
-     "note": "",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "近況(1走)",
-     "edge": 1.0,
-     "n": 1,
-     "contrib": 1.5,
-     "note": "直近ほど重い加重平均"
-    },
-    {
-     "label": "右回り",
-     "edge": 0.32,
-     "n": 1,
-     "contrib": 0.874,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "ハイペース実績",
-     "edge": 0.624,
-     "n": 1,
-     "contrib": 0.561,
-     "note": "予測ペースでの過去成績",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "展開:ハイペース × 逃げ",
+     "label": "展開:ハイペース × 先行",
      "edge": -0.5,
-     "n": 24,
+     "n": 18,
      "contrib": -0.4,
      "note": "展開が向かない"
     },
     {
-     "label": "脚質:逃げ",
-     "edge": 0.538,
-     "n": 212,
-     "contrib": 0.156,
-     "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.335
-    },
-    {
-     "label": "厩舎:松永幹夫",
-     "edge": 0.164,
-     "n": 391,
-     "contrib": 0.098,
-     "note": "調教師の重賞級での成績",
-     "top3_rate": 0.248
-    },
-    {
      "label": "牝馬",
      "edge": -0.177,
      "n": 583,
@@ -4166,31 +3374,49 @@
      "top3_rate": 0.178
     },
     {
-     "label": "枠7の有利不利",
-     "edge": -0.039,
-     "n": 465,
-     "contrib": -0.01,
+     "label": "枠1の有利不利",
+     "edge": 0.222,
+     "n": 307,
+     "contrib": 0.056,
      "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.202
+     "top3_rate": 0.261
+    },
+    {
+     "label": "脚質:先行",
+     "edge": 0.139,
+     "n": 593,
+     "contrib": 0.04,
+     "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
+     "top3_rate": 0.241
+    },
+    {
+     "label": "厩舎:西園翔太",
+     "edge": -0.047,
+     "n": 101,
+     "contrib": -0.028,
+     "note": "調教師の重賞級での成績",
+     "top3_rate": 0.198
     },
     {
      "label": "距離帯 マイル(1401-1800)",
-     "edge": null,
-     "n": 0,
+     "edge": 0.369,
+     "n": 2,
      "contrib": 0.0,
-     "note": "データなし"
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
     },
     {
      "label": "1600m",
-     "edge": null,
-     "n": 0,
+     "edge": 0.369,
+     "n": 2,
      "contrib": 0.0,
-     "note": "データなし"
+     "note": "※自身の平均比",
+     "top3_rate": 1.0
     },
     {
      "label": "芝",
-     "edge": 0.32,
-     "n": 1,
+     "edge": 0.369,
+     "n": 2,
      "contrib": 0.0,
      "note": "※自身の平均比",
      "top3_rate": 1.0
@@ -4217,7 +3443,7 @@
      "note": "データなし"
     },
     {
-     "label": "○○騎乗",
+     "label": "国分恭騎乗",
      "edge": null,
      "n": 0,
      "contrib": 0.0,
@@ -4231,21 +3457,28 @@
      "note": "データなし"
     },
     {
-     "label": "中5〜10週(35日)",
+     "label": "ハイペース実績",
+     "edge": null,
+     "n": 0,
+     "contrib": 0.0,
+     "note": "データなし"
+    },
+    {
+     "label": "中3〜4週(21日)",
      "edge": null,
      "n": 0,
      "contrib": 0.0,
      "note": "データなし"
     }
    ],
-   "score": 52.5,
+   "score": 56.6,
    "mark": "",
-   "rank": 17,
+   "rank": 13,
    "actual": null,
    "thin": {
     "flag": true,
-    "career_n": 1,
-    "thin_share": 0.95
+    "career_n": 2,
+    "thin_share": 0.98
    }
   },
   {
@@ -4256,14 +3489,14 @@
     "芝"
    ],
    "fit_bad": [],
-   "horse_no": 20,
-   "frame": 7,
+   "horse_no": 7,
+   "frame": 4,
    "jockey": "津村",
-   "odds": null,
-   "popularity": null,
+   "odds": 7.4,
+   "popularity": 3,
    "main_style": "逃げ",
    "career_n": 2,
-   "raw": 4.299,
+   "raw": 4.3228,
    "reasons": [
     {
      "label": "総合力",
@@ -4283,7 +3516,7 @@
     {
      "label": "展開:ハイペース × 逃げ",
      "edge": -0.5,
-     "n": 24,
+     "n": 18,
      "contrib": -0.4,
      "note": "展開が向かない"
     },
@@ -4312,12 +3545,12 @@
      "top3_rate": 0.178
     },
     {
-     "label": "枠7の有利不利",
-     "edge": -0.039,
-     "n": 465,
-     "contrib": -0.01,
+     "label": "枠4の有利不利",
+     "edge": 0.054,
+     "n": 359,
+     "contrib": 0.014,
      "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.202
+     "top3_rate": 0.223
     },
     {
      "label": "距離帯 マイル(1401-1800)",
@@ -4398,188 +3631,14 @@
      "note": "データなし"
     }
    ],
-   "score": 50.5,
+   "score": 56.3,
    "mark": "",
-   "rank": 18,
+   "rank": 14,
    "actual": null,
    "thin": {
     "flag": true,
     "career_n": 2,
     "thin_share": 0.97
-   }
-  },
-  {
-   "horse_id": "2024107039",
-   "horse_name": "ラプチュラス",
-   "fit": 0.331,
-   "fit_good": [
-    "距離帯 マイル(1401-1800)",
-    "1600m",
-    "芝",
-    "右回り"
-   ],
-   "fit_bad": [],
-   "horse_no": 16,
-   "frame": 6,
-   "jockey": "○○",
-   "odds": null,
-   "popularity": null,
-   "main_style": "先行",
-   "career_n": 2,
-   "raw": 4.2731,
-   "reasons": [
-    {
-     "label": "総合力",
-     "edge": 1.07,
-     "n": 2,
-     "contrib": 3.209,
-     "note": "",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "近況(2走)",
-     "edge": 0.846,
-     "n": 2,
-     "contrib": 1.037,
-     "note": "直近ほど重い加重平均"
-    },
-    {
-     "label": "右回り",
-     "edge": 0.215,
-     "n": 1,
-     "contrib": 0.588,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "展開:ハイペース × 先行",
-     "edge": -0.5,
-     "n": 24,
-     "contrib": -0.4,
-     "note": "展開が向かない"
-    },
-    {
-     "label": "牝馬",
-     "edge": -0.177,
-     "n": 583,
-     "contrib": -0.089,
-     "note": "この条件での性別の傾向",
-     "top3_rate": 0.172
-    },
-    {
-     "label": "2歳",
-     "edge": -0.134,
-     "n": 169,
-     "contrib": -0.067,
-     "note": "この条件での年齢の傾向",
-     "top3_rate": 0.178
-    },
-    {
-     "label": "脚質:先行",
-     "edge": 0.139,
-     "n": 593,
-     "contrib": 0.04,
-     "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.241
-    },
-    {
-     "label": "厩舎:西園翔太",
-     "edge": -0.047,
-     "n": 101,
-     "contrib": -0.028,
-     "note": "調教師の重賞級での成績",
-     "top3_rate": 0.198
-    },
-    {
-     "label": "枠6の有利不利",
-     "edge": -0.065,
-     "n": 387,
-     "contrib": -0.017,
-     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.196
-    },
-    {
-     "label": "距離帯 マイル(1401-1800)",
-     "edge": 0.369,
-     "n": 2,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "1600m",
-     "edge": 0.369,
-     "n": 2,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "芝",
-     "edge": 0.369,
-     "n": 2,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "馬場-",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "阪神",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "G1実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "○○騎乗",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "阪神ＪＦ実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "ハイペース実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "中3〜4週(21日)",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    }
-   ],
-   "score": 50.3,
-   "mark": "",
-   "rank": 19,
-   "actual": null,
-   "thin": {
-    "flag": true,
-    "career_n": 2,
-    "thin_share": 0.99
    }
   },
   {
@@ -4592,14 +3651,14 @@
     "芝"
    ],
    "fit_bad": [],
-   "horse_no": 9,
-   "frame": 3,
+   "horse_no": 4,
+   "frame": 2,
    "jockey": "吉村",
-   "odds": null,
-   "popularity": null,
+   "odds": 107.2,
+   "popularity": 15,
    "main_style": "先行",
    "career_n": 2,
-   "raw": 4.1031,
+   "raw": 4.1654,
    "reasons": [
     {
      "label": "総合力",
@@ -4619,7 +3678,7 @@
     {
      "label": "展開:ハイペース × 先行",
      "edge": -0.5,
-     "n": 24,
+     "n": 18,
      "contrib": -0.4,
      "note": "展開が向かない"
     },
@@ -4640,20 +3699,20 @@
      "top3_rate": 0.178
     },
     {
+     "label": "枠2の有利不利",
+     "edge": 0.209,
+     "n": 326,
+     "contrib": 0.053,
+     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
+     "top3_rate": 0.258
+    },
+    {
      "label": "脚質:先行",
      "edge": 0.139,
      "n": 593,
      "contrib": 0.04,
      "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
      "top3_rate": 0.241
-    },
-    {
-     "label": "枠3の有利不利",
-     "edge": -0.036,
-     "n": 350,
-     "contrib": -0.009,
-     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.203
     },
     {
      "label": "距離帯 マイル(1401-1800)",
@@ -4736,186 +3795,14 @@
      "note": "データなし"
     }
    ],
-   "score": 48.6,
+   "score": 54.3,
    "mark": "",
-   "rank": 20,
+   "rank": 15,
    "actual": null,
    "thin": {
     "flag": true,
     "career_n": 2,
-    "thin_share": 0.99
-   }
-  },
-  {
-   "horse_id": "2024102247",
-   "horse_name": "テンタシオン",
-   "fit": 0.32,
-   "fit_good": [
-    "距離帯 マイル(1401-1800)",
-    "芝",
-    "右回り"
-   ],
-   "fit_bad": [],
-   "horse_no": 11,
-   "frame": 4,
-   "jockey": "田山",
-   "odds": null,
-   "popularity": null,
-   "main_style": "逃げ",
-   "career_n": 1,
-   "raw": 3.9926,
-   "reasons": [
-    {
-     "label": "総合力",
-     "edge": 0.624,
-     "n": 1,
-     "contrib": 1.872,
-     "note": "",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "近況(1走)",
-     "edge": 1.0,
-     "n": 1,
-     "contrib": 1.5,
-     "note": "直近ほど重い加重平均"
-    },
-    {
-     "label": "右回り",
-     "edge": 0.32,
-     "n": 1,
-     "contrib": 0.874,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "展開:ハイペース × 逃げ",
-     "edge": -0.5,
-     "n": 24,
-     "contrib": -0.4,
-     "note": "展開が向かない"
-    },
-    {
-     "label": "脚質:逃げ",
-     "edge": 0.538,
-     "n": 212,
-     "contrib": 0.156,
-     "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.335
-    },
-    {
-     "label": "厩舎:辻野泰之",
-     "edge": 0.221,
-     "n": 181,
-     "contrib": 0.133,
-     "note": "調教師の重賞級での成績",
-     "top3_rate": 0.265
-    },
-    {
-     "label": "牝馬",
-     "edge": -0.177,
-     "n": 583,
-     "contrib": -0.089,
-     "note": "この条件での性別の傾向",
-     "top3_rate": 0.172
-    },
-    {
-     "label": "2歳",
-     "edge": -0.134,
-     "n": 169,
-     "contrib": -0.067,
-     "note": "この条件での年齢の傾向",
-     "top3_rate": 0.178
-    },
-    {
-     "label": "枠4の有利不利",
-     "edge": 0.054,
-     "n": 359,
-     "contrib": 0.014,
-     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.223
-    },
-    {
-     "label": "距離帯 マイル(1401-1800)",
-     "edge": 0.32,
-     "n": 1,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "1600m",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "芝",
-     "edge": 0.32,
-     "n": 1,
-     "contrib": 0.0,
-     "note": "※自身の平均比",
-     "top3_rate": 1.0
-    },
-    {
-     "label": "馬場-",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "阪神",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "G1実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "田山騎乗",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "阪神ＪＦ実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "ハイペース実績",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    },
-    {
-     "label": "中5〜10週(36日)",
-     "edge": null,
-     "n": 0,
-     "contrib": 0.0,
-     "note": "データなし"
-    }
-   ],
-   "score": 47.5,
-   "mark": "",
-   "rank": 21,
-   "actual": null,
-   "thin": {
-    "flag": true,
-    "career_n": 1,
-    "thin_share": 0.93
+    "thin_share": 0.98
    }
   },
   {
@@ -4928,11 +3815,11 @@
     "芝"
    ],
    "fit_bad": [],
-   "horse_no": 24,
+   "horse_no": 18,
    "frame": 8,
    "jockey": "斎藤",
-   "odds": null,
-   "popularity": null,
+   "odds": 57.4,
+   "popularity": 12,
    "main_style": "差し",
    "career_n": 1,
    "raw": 3.6601,
@@ -4955,7 +3842,7 @@
     {
      "label": "展開:ハイペース × 差し",
      "edge": 0.5,
-     "n": 24,
+     "n": 18,
      "contrib": 0.4,
      "note": "展開が向く"
     },
@@ -5080,9 +3967,9 @@
      "note": "データなし"
     }
    ],
-   "score": 44.1,
+   "score": 47.8,
    "mark": "",
-   "rank": 22,
+   "rank": 16,
    "actual": null,
    "thin": {
     "flag": true,
@@ -5098,14 +3985,14 @@
     "芝"
    ],
    "fit_bad": [],
-   "horse_no": 3,
-   "frame": 1,
+   "horse_no": 11,
+   "frame": 6,
    "jockey": "幸",
-   "odds": null,
-   "popularity": null,
+   "odds": 145.7,
+   "popularity": 17,
    "main_style": "差し",
    "career_n": 2,
-   "raw": 2.7392,
+   "raw": 2.6663,
    "reasons": [
     {
      "label": "総合力",
@@ -5125,7 +4012,7 @@
     {
      "label": "展開:ハイペース × 差し",
      "edge": 0.5,
-     "n": 24,
+     "n": 18,
      "contrib": 0.4,
      "note": "展開が向く"
     },
@@ -5154,20 +4041,20 @@
      "top3_rate": 0.178
     },
     {
-     "label": "枠1の有利不利",
-     "edge": 0.222,
-     "n": 307,
-     "contrib": 0.056,
-     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.261
-    },
-    {
      "label": "脚質:差し",
      "edge": 0.117,
      "n": 1204,
      "contrib": 0.034,
      "note": "このコースでの脚質傾向。212レースから。信頼度×0.73",
      "top3_rate": 0.236
+    },
+    {
+     "label": "枠6の有利不利",
+     "edge": -0.065,
+     "n": 387,
+     "contrib": -0.017,
+     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
+     "top3_rate": 0.196
     },
     {
      "label": "距離帯 マイル(1401-1800)",
@@ -5248,14 +4135,14 @@
      "note": "データなし"
     }
    ],
-   "score": 34.8,
+   "score": 35.1,
    "mark": "",
-   "rank": 23,
+   "rank": 17,
    "actual": null,
    "thin": {
     "flag": true,
     "career_n": 2,
-    "thin_share": 0.79
+    "thin_share": 0.81
    }
   },
   {
@@ -5268,14 +4155,14 @@
    "fit_bad": [
     "1600m"
    ],
-   "horse_no": 8,
-   "frame": 3,
+   "horse_no": 10,
+   "frame": 5,
    "jockey": "池添",
-   "odds": null,
-   "popularity": null,
+   "odds": 230.8,
+   "popularity": 18,
    "main_style": "追込",
    "career_n": 3,
-   "raw": 2.2668,
+   "raw": 2.2703,
    "reasons": [
     {
      "label": "近況(3走)",
@@ -5303,7 +4190,7 @@
     {
      "label": "展開:ハイペース × 追込",
      "edge": 0.5,
-     "n": 24,
+     "n": 18,
      "contrib": 0.4,
      "note": "展開が向く"
     },
@@ -5340,20 +4227,20 @@
      "top3_rate": 0.178
     },
     {
-     "label": "枠3の有利不利",
-     "edge": -0.036,
-     "n": 350,
-     "contrib": -0.009,
-     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
-     "top3_rate": 0.203
-    },
-    {
      "label": "厩舎:岡田稲男",
      "edge": -0.015,
      "n": 198,
      "contrib": -0.009,
      "note": "調教師の重賞級での成績",
      "top3_rate": 0.207
+    },
+    {
+     "label": "枠5の有利不利",
+     "edge": -0.022,
+     "n": 374,
+     "contrib": -0.006,
+     "note": "このコースでの枠傾向。212レースから。信頼度×0.73",
+     "top3_rate": 0.206
     },
     {
      "label": "距離帯 マイル(1401-1800)",
@@ -5424,7 +4311,7 @@
    ],
    "score": 30.0,
    "mark": "",
-   "rank": 24,
+   "rank": 18,
    "actual": null,
    "thin": {
     "flag": true,
@@ -5437,6 +4324,14 @@
   "chaos_score": 0.575,
   "comment": "標準的。ヒモに中穴を1〜2頭。 (1番人気勝率 27% / 6番人気以下の勝率 17%)"
  },
- "draw_pending": true,
- "market": null
+ "draw_pending": false,
+ "market": {
+  "lines": [
+   "◎レイクイーンは11番人気 → ◎が4人気以下だった時の実績: 複勝率23%（過去145R）",
+   "  ⚠ モデル単独の穴推しゾーン。軸にするなら理由表示を見て納得できる時だけ",
+   "1番人気ジーティーマイカをモデルは12位評価 → 同じ立場の1番人気の実績: 複勝率55%（過去155R）"
+  ],
+  "hon_zone": "4人気以下",
+  "source": "roisim.py --grade G1,G2,G3 --since 2024-01-01 (354レース, 生成2026-10-05)"
+ }
 }
