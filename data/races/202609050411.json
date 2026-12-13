@@ -4333,5 +4333,66 @@
   ],
   "hon_zone": "4人気以下",
   "source": "roisim.py --grade G1,G2,G3 --since 2024-01-01 (354レース, 生成2026-10-05)"
+ },
+ "result": {
+  "source": "予想時の印（predictions_log）",
+  "top3": [
+   {
+    "finish": 1,
+    "horse_no": 1,
+    "horse_name": "ジーティーマイカ",
+    "my_rank": 12,
+    "my_mark": "",
+    "popularity": 1,
+    "odds": 2.7
+   },
+   {
+    "finish": 2,
+    "horse_no": 5,
+    "horse_name": "シルバーウィル",
+    "my_rank": 10,
+    "my_mark": "",
+    "popularity": 6,
+    "odds": 17.0
+   },
+   {
+    "finish": 3,
+    "horse_no": 9,
+    "horse_name": "プルヴィナル",
+    "my_rank": 6,
+    "my_mark": "",
+    "popularity": 2,
+    "odds": 3.2
+   }
+  ],
+  "marks_in_top3": 0,
+  "marks_total": 5,
+  "pop5_in_top3": 2,
+  "payouts": {
+   "3連単": [
+    {
+     "combo": "1-5-9",
+     "amount": 12890
+    }
+   ],
+   "3連複": [
+    {
+     "combo": "1-5-9",
+     "amount": 2480
+    }
+   ],
+   "単勝": [
+    {
+     "combo": "1",
+     "amount": 270
+    }
+   ],
+   "馬連": [
+    {
+     "combo": "1-5",
+     "amount": 2170
+    }
+   ]
+  }
  }
 }

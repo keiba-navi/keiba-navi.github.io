@@ -4145,5 +4145,66 @@
   ],
   "hon_zone": "2-3人気",
   "source": "roisim.py --grade G1,G2,G3 --since 2024-01-01 (354レース, 生成2026-10-05)"
+ },
+ "result": {
+  "source": "予想時の印（predictions_log）",
+  "top3": [
+   {
+    "finish": 1,
+    "horse_no": 10,
+    "horse_name": "エコロレーヴ",
+    "my_rank": 1,
+    "my_mark": "◎",
+    "popularity": 2,
+    "odds": 4.8
+   },
+   {
+    "finish": 2,
+    "horse_no": 9,
+    "horse_name": "マーゴットゲイン",
+    "my_rank": 15,
+    "my_mark": "",
+    "popularity": 4,
+    "odds": 6.4
+   },
+   {
+    "finish": 3,
+    "horse_no": 16,
+    "horse_name": "ドンアミティエ",
+    "my_rank": 4,
+    "my_mark": "△",
+    "popularity": 8,
+    "odds": 25.9
+   }
+  ],
+  "marks_in_top3": 2,
+  "marks_total": 5,
+  "pop5_in_top3": 2,
+  "payouts": {
+   "3連単": [
+    {
+     "combo": "10-9-16",
+     "amount": 39270
+    }
+   ],
+   "3連複": [
+    {
+     "combo": "9-10-16",
+     "amount": 11370
+    }
+   ],
+   "単勝": [
+    {
+     "combo": "10",
+     "amount": 480
+    }
+   ],
+   "馬連": [
+    {
+     "combo": "9-10",
+     "amount": 1560
+    }
+   ]
+  }
  }
 }
