@@ -3929,5 +3929,66 @@
   ],
   "hon_zone": "4人気以下",
   "source": "roisim.py --grade G1,G2,G3 --since 2024-01-01 (354レース, 生成2026-10-05)"
+ },
+ "result": {
+  "source": "予想時の印（predictions_log）",
+  "top3": [
+   {
+    "finish": 1,
+    "horse_no": 11,
+    "horse_name": "スタースポット",
+    "my_rank": 2,
+    "my_mark": "○",
+    "popularity": 5,
+    "odds": 11.6
+   },
+   {
+    "finish": 2,
+    "horse_no": 13,
+    "horse_name": "アゴルディーノ",
+    "my_rank": 5,
+    "my_mark": "☆",
+    "popularity": 7,
+    "odds": 32.8
+   },
+   {
+    "finish": 3,
+    "horse_no": 2,
+    "horse_name": "オンユアマークス",
+    "my_rank": 3,
+    "my_mark": "▲",
+    "popularity": 2,
+    "odds": 4.5
+   }
+  ],
+  "marks_in_top3": 3,
+  "marks_total": 5,
+  "pop5_in_top3": 2,
+  "payouts": {
+   "3連単": [
+    {
+     "combo": "11-13-2",
+     "amount": 115730
+    }
+   ],
+   "3連複": [
+    {
+     "combo": "2-11-13",
+     "amount": 14610
+    }
+   ],
+   "単勝": [
+    {
+     "combo": "11",
+     "amount": 1160
+    }
+   ],
+   "馬連": [
+    {
+     "combo": "11-13",
+     "amount": 10130
+    }
+   ]
+  }
  }
 }
